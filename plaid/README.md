@@ -12,4 +12,5 @@ Run:
 - `assets/plaid-convert.js` – Plaid accounts + transactions -> cash CSV rows (date, account, counterparty, category, receipts, payments, running balance, activity, transaction ID).
 - `assets/plaid-connect.js` – the button: Plaid Link, fetch, convert, hand the CSV to the normal import review.
 - `plaid/sandbox-fixture.json` – mock data shaped like Plaid sandbox responses (used when no keys are set).
-- Tests: `node --test plaid/convert.test.mjs`
+- `plaid/items.mjs` – linked-bank store (`PLAID_STORE` overrides the path; mock mode uses `.plaid/mock-items.json`, never the real store), the token-free list, and the merge that drops duplicate accounts/transactions across linked banks. Routes: `/api/plaid/status` (list), `/api/plaid/remove` (Plaid /item/remove + delete from store), `/api/plaid/mock-link` (mock only).
+- Tests: `node --test plaid/`
