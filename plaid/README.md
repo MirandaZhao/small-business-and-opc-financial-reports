@@ -12,4 +12,4 @@ Run:
 - `assets/plaid-convert.js` – Plaid accounts + transactions -> cash CSV rows (date, account, counterparty, category, receipts, payments, running balance, activity, transaction ID).
 - `assets/plaid-connect.js` – the button: Plaid Link, fetch, convert, hand the CSV to the normal import review.
 - `plaid/sandbox-fixture.json` – mock data shaped like Plaid sandbox responses (used when no keys are set).
-- Tests: `node --test plaid/`
+- Tests: `node --test plaid/convert.test.mjs`
