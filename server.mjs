@@ -72,8 +72,9 @@ createServer(async (req, res) => {
     try {
       let body = {};
       if (req.method === 'POST') { let raw = ''; for await (const c of req) raw += c; body = raw ? JSON.parse(raw) : {}; }
-      res.writeHead(200, { 'Content-Type': 'application/json' }).end(JSON.stringify(await handler(body)));
-    } catch (e) { res.writeHead(500, { 'Content-Type': 'application/json' }).end(JSON.stringify({ error: e.message })); }
+      const result = JSON.stringify(await handler(body));
+      res.writeHead(200, { 'Content-Type': 'application/json' }).end(result);
+    } catch (e) { if (!res.headersSent) res.writeHead(500, { 'Content-Type': 'application/json' }).end(JSON.stringify({ error: e.message })); }
     return;
   }
   const rel = normalize(decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname)).replace(/^([/\\])+/, '');
