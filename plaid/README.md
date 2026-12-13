@@ -14,3 +14,5 @@ Run:
 - `plaid/sandbox-fixture.json` – mock data shaped like Plaid sandbox responses (used when no keys are set).
 - `plaid/items.mjs` – linked-bank store (`PLAID_STORE` overrides the path; mock mode uses `.plaid/mock-items.json`, never the real store), the token-free list, and the merge that drops duplicate accounts/transactions across linked banks. Routes: `/api/plaid/status` (list), `/api/plaid/remove` (Plaid /item/remove + delete from store), `/api/plaid/mock-link` (mock only).
 - Tests: `node --test plaid/`
+
+Overview and setup: [main README](../README.md).
