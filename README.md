@@ -6,7 +6,7 @@
 
 **有数是给一人公司（OPC）和小微企业的现金报告。** 把微信、支付宝、银行账单，或通过 Plaid 连接的美国银行账户，变成一份看得懂的经营现金报告。
 
-v0.4.0 · 无需注册 · 数据在本机处理 · 中英文界面（人民币 / 美元）
+v0.5.0（新增 Plaid 连接银行）· 无需注册 · 数据在本机处理 · 中英文界面（人民币 / 美元）
 
 ## 能看到什么
 
@@ -18,7 +18,7 @@ v0.4.0 · 无需注册 · 数据在本机处理 · 中英文界面（人民币 /
 
 ## 快速开始
 
-**只用账单文件：** [下载 ZIP][download]，完整解压，双击 `index.html`（保留 `assets/`、`templates/` 的位置）。
+**只用账单文件：** [下载 ZIP][download]，完整解压，双击 `index.html`（保留 `assets/`、`templates/` 的位置）。这个 ZIP 是 v0.4.0，只含账单功能，不含 Plaid；要连银行请用下面的本地运行。
 
 **本地运行（Plaid 需要）：** 需要 Node.js（支持 `process.loadEnvFile`，即 20.12+）。
 
@@ -68,7 +68,7 @@ node --test plaid/
 
 **Youshu is a cash report for solo founders and small businesses.** It turns WeChat Pay, Alipay and bank statements, or US bank accounts linked through Plaid, into a readable cash report: monthly receipts, payments and surplus; income and cost breakdowns you can click down to transactions; a six-month cash forecast sandbox; and random example businesses to try without data.
 
-**Run:** download the [ZIP][download] and open `index.html`, or, for Plaid, `cp .env.example .env` then `node server.mjs` (Node 20.12+) and open http://127.0.0.1:8766.
+**Run:** download the [ZIP][download] (v0.4.0, statements only, no Plaid) and open `index.html`, or, for Plaid, `cp .env.example .env` then `node server.mjs` (Node 20.12+) and open http://127.0.0.1:8766.
 
 **Data sources:** statement upload (CSV, Excel, PDF), or Plaid via **My report → Connect bank (Plaid)**. Plaid data is converted to the same cash-ledger format and goes through the same review screen. Several banks can be linked and disconnected.
 
