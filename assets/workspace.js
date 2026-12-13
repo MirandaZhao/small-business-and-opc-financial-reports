@@ -330,7 +330,7 @@ function checkData(){if(source?.bankReview){checkBankData();return;}try{
   if(source.format==='pdf'&&kind==='cash'&&window.YoushuPdf&&!result.errors.length){pdfAudit=YoushuPdf.audit(rows);rows=pdfAudit.rows;errors.push(...pdfAudit.errors);}
   const seen=new Map();let duplicates=0;rows=rows.filter(r=>{const key=fingerprint(kind,r);if(seen.has(key)&&rowSignature(kind,seen.get(key))===rowSignature(kind,r)){duplicates++;return $('#ys-duplicates').value!=='drop';}seen.set(key,r);return true;});
   if(duplicates&&$('#ys-duplicates').value==='block')errors.push({message:'本文件内有 '+duplicates+' 条疑似重复，请核对后选择去重或保留。'});
-  let added;if(!errors.length)added=L.add(config(),{name:source.name,fingerprint:source.fingerprint,kind,sourceType:'generic',rows,importedAt:new Date().toISOString()});
+  let added;if(!errors.length)added=L.add(config(),{name:source.name,fingerprint:source.fingerprint,kind,sourceType:'generic',...(window.YoushuPlaid?.currencyFor(source.name)?{currency:window.YoushuPlaid.currencyFor(source.name)}:{}),rows,importedAt:new Date().toISOString()});
   if(added){const v=D.validateProject(added.project);errors.push(...v.errors);}
   const warnings=(result.warnings||[]).concat(pdfAudit?.warnings||[]).filter(w=>w.code!=='DUPLICATE_ROW');
   if(errors.length){preview=null;$('#ys-commit').disabled=true;$('#ys-options').open=true;status('#ys-validation','有 '+errors.length+' 项需要修正。\n'+errors.slice(0,20).map(e=>(e.row?'第 '+e.row+' 行：':'')+(e.message||'').replace(/“([a-zA-Z]+)”/g,(_,f)=>'“'+(friendly[f]||f)+'”')).join('\n'),'error');}
