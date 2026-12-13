@@ -1,6 +1,6 @@
 # Deployment
 
-Youshu 0.4.0 is a static web application. `index.html` is the homepage. No backend database or build step is required.
+Youshu 0.5.0 is a static web application. `index.html` is the homepage. No backend database or build step is required. The one exception is the Plaid bank connection, which needs the local server (see "Plaid" below).
 
 ## Local use
 
@@ -15,6 +15,10 @@ Fully extract the package and open `index.html` to enter Random experience. Keep
 
 Review the file list before publishing. Do not upload real statements, personal ledger backups, personal reports, or browser profile folders. Preparing a release package does not mean the website is already live.
 
+## Plaid (local server)
+
+Connecting a bank through Plaid does not work from a static host or from a double-clicked `index.html`. Run `node server.mjs` (Node 20.12+) on your own computer and open http://127.0.0.1:8766. Keys go in `.env`, linked banks are stored in `.plaid/`; both stay on that computer and are git-ignored. Do not upload `.env` or `.plaid/` to any host. Without keys, or with `PLAID_MOCK=1`, the server uses mock data. Details: [README](README.md) and [plaid/README.md](plaid/README.md).
+
 ## Storage scope
 
 Ledgers are saved in each user's current browser storage, not on the static hosting server. Different browsers, website addresses, or local file locations may use separate storage and do not automatically synchronize. Before changing the access address, download a ledger backup and restore it at the new address.
@@ -25,7 +29,7 @@ When updating the website, retain all resources and their relative paths, then c
 
 # 部署说明
 
-下载压缩包。有数 0.4.0 是静态网页软件。`index.html` 为首页，不需要后端数据库或构建步骤。
+下载压缩包。有数 0.5.0 是静态网页软件。`index.html` 为首页，不需要后端数据库或构建步骤。唯一的例外是 Plaid 连接银行，需要本地服务（见下方“Plaid”）。
 
 ## 本机使用
 
@@ -39,6 +43,10 @@ When updating the website, retain all resources and their relative paths, then c
 4. 在没有账本的新浏览器环境中确认“我的报告”为空，再使用虚构账单检查导入、保存及刷新恢复。
 
 发布前检查文件列表，不要上传真实账单、个人账本备份、个人报告或浏览器资料目录。发布包的准备不代表网站已经上线。
+
+## Plaid（本地服务）
+
+Plaid 连接银行在静态网站上、或直接双击 `index.html` 时都不能用。请在自己电脑上运行 `node server.mjs`（Node 20.12+），打开 http://127.0.0.1:8766。密钥放在 `.env`，已连接的银行存在 `.plaid/`，都只留在这台电脑上，并被 git 忽略；不要把 `.env` 或 `.plaid/` 上传到任何网站。不填密钥或设置 `PLAID_MOCK=1` 时使用模拟数据。详见 [README](README.md) 和 [plaid/README.md](plaid/README.md)。
 
 ## 保存范围
 
