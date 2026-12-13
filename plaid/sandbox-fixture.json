@@ -1,0 +1,1106 @@
+{
+ "_note": "Mock data shaped like Plaid sandbox /accounts/get + /transactions/sync responses. Not real bank data.",
+ "institution": "First Platypus Bank",
+ "accounts": [
+  {
+   "account_id": "acc_chk_0000",
+   "balances": {
+    "available": 48420.55,
+    "current": 48520.55,
+    "iso_currency_code": "USD",
+    "limit": null,
+    "unofficial_currency_code": null
+   },
+   "mask": "0000",
+   "name": "Plaid Checking",
+   "official_name": "Plaid Gold Standard 0% Interest Checking",
+   "subtype": "checking",
+   "type": "depository"
+  },
+  {
+   "account_id": "acc_sav_1111",
+   "balances": {
+    "available": 42000.0,
+    "current": 42000.0,
+    "iso_currency_code": "USD",
+    "limit": null,
+    "unofficial_currency_code": null
+   },
+   "mask": "1111",
+   "name": "Plaid Saving",
+   "official_name": "Plaid Silver Standard 0.1% Interest Saving",
+   "subtype": "savings",
+   "type": "depository"
+  }
+ ],
+ "added": [
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -7400,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-03",
+   "authorized_date": "2026-07-03",
+   "name": "ACME CORP INVOICE PAYMENT",
+   "merchant_name": "Acme Corp",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0001",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -2400,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-15",
+   "authorized_date": "2026-07-15",
+   "name": "STRIPE TRANSFER",
+   "merchant_name": "Stripe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0002",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 2200,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-01",
+   "authorized_date": "2026-07-01",
+   "name": "WEWORK MEMBERSHIP",
+   "merchant_name": "WeWork",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0003",
+   "personal_finance_category": {
+    "primary": "RENT_AND_UTILITIES",
+    "detailed": "RENT_AND_UTILITIES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 474.76,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-05",
+   "authorized_date": "2026-07-05",
+   "name": "OPENAI API",
+   "merchant_name": "OpenAI",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0004",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 155.31,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-08",
+   "authorized_date": "2026-07-08",
+   "name": "AMAZON WEB SERVICES",
+   "merchant_name": "Amazon Web Services",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0005",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 54.99,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-12",
+   "authorized_date": "2026-07-12",
+   "name": "ADOBE CREATIVE CLOUD",
+   "merchant_name": "Adobe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0006",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 158.55,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-18",
+   "authorized_date": "2026-07-18",
+   "name": "UNITED AIRLINES",
+   "merchant_name": "United Airlines",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0007",
+   "personal_finance_category": {
+    "primary": "TRAVEL",
+    "detailed": "TRAVEL_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 45.18,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-20",
+   "authorized_date": "2026-07-20",
+   "name": "STARBUCKS",
+   "merchant_name": "Starbucks",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0008",
+   "personal_finance_category": {
+    "primary": "FOOD_AND_DRINK",
+    "detailed": "FOOD_AND_DRINK_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-25",
+   "authorized_date": "2026-07-25",
+   "name": "TRANSFER TO SAVINGS",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0009",
+   "personal_finance_category": {
+    "primary": "TRANSFER_OUT",
+    "detailed": "TRANSFER_OUT_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_sav_1111",
+   "amount": -1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-25",
+   "authorized_date": "2026-07-25",
+   "name": "TRANSFER FROM CHECKING",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0010",
+   "personal_finance_category": {
+    "primary": "TRANSFER_IN",
+    "detailed": "TRANSFER_IN_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 12,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-07-28",
+   "authorized_date": "2026-07-28",
+   "name": "MONTHLY SERVICE FEE",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0011",
+   "personal_finance_category": {
+    "primary": "BANK_FEES",
+    "detailed": "BANK_FEES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -8100,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-03",
+   "authorized_date": "2026-08-03",
+   "name": "ACME CORP INVOICE PAYMENT",
+   "merchant_name": "Acme Corp",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0012",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -2400,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-15",
+   "authorized_date": "2026-08-15",
+   "name": "STRIPE TRANSFER",
+   "merchant_name": "Stripe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0013",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 2200,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-01",
+   "authorized_date": "2026-08-01",
+   "name": "WEWORK MEMBERSHIP",
+   "merchant_name": "WeWork",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0014",
+   "personal_finance_category": {
+    "primary": "RENT_AND_UTILITIES",
+    "detailed": "RENT_AND_UTILITIES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 598.33,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-05",
+   "authorized_date": "2026-08-05",
+   "name": "OPENAI API",
+   "merchant_name": "OpenAI",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0015",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 173.62,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-08",
+   "authorized_date": "2026-08-08",
+   "name": "AMAZON WEB SERVICES",
+   "merchant_name": "Amazon Web Services",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0016",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 54.99,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-12",
+   "authorized_date": "2026-08-12",
+   "name": "ADOBE CREATIVE CLOUD",
+   "merchant_name": "Adobe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0017",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 70.31,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-18",
+   "authorized_date": "2026-08-18",
+   "name": "UNITED AIRLINES",
+   "merchant_name": "United Airlines",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0018",
+   "personal_finance_category": {
+    "primary": "TRAVEL",
+    "detailed": "TRAVEL_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 63.0,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-20",
+   "authorized_date": "2026-08-20",
+   "name": "STARBUCKS",
+   "merchant_name": "Starbucks",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0019",
+   "personal_finance_category": {
+    "primary": "FOOD_AND_DRINK",
+    "detailed": "FOOD_AND_DRINK_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-25",
+   "authorized_date": "2026-08-25",
+   "name": "TRANSFER TO SAVINGS",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0020",
+   "personal_finance_category": {
+    "primary": "TRANSFER_OUT",
+    "detailed": "TRANSFER_OUT_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_sav_1111",
+   "amount": -1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-25",
+   "authorized_date": "2026-08-25",
+   "name": "TRANSFER FROM CHECKING",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0021",
+   "personal_finance_category": {
+    "primary": "TRANSFER_IN",
+    "detailed": "TRANSFER_IN_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 12,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-08-28",
+   "authorized_date": "2026-08-28",
+   "name": "MONTHLY SERVICE FEE",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0022",
+   "personal_finance_category": {
+    "primary": "BANK_FEES",
+    "detailed": "BANK_FEES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -6200,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-03",
+   "authorized_date": "2026-09-03",
+   "name": "ACME CORP INVOICE PAYMENT",
+   "merchant_name": "Acme Corp",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0023",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -2400,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-15",
+   "authorized_date": "2026-09-15",
+   "name": "STRIPE TRANSFER",
+   "merchant_name": "Stripe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0024",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 2200,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-01",
+   "authorized_date": "2026-09-01",
+   "name": "WEWORK MEMBERSHIP",
+   "merchant_name": "WeWork",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0025",
+   "personal_finance_category": {
+    "primary": "RENT_AND_UTILITIES",
+    "detailed": "RENT_AND_UTILITIES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 512.25,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-05",
+   "authorized_date": "2026-09-05",
+   "name": "OPENAI API",
+   "merchant_name": "OpenAI",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0026",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 156.5,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-08",
+   "authorized_date": "2026-09-08",
+   "name": "AMAZON WEB SERVICES",
+   "merchant_name": "Amazon Web Services",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0027",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 54.99,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-12",
+   "authorized_date": "2026-09-12",
+   "name": "ADOBE CREATIVE CLOUD",
+   "merchant_name": "Adobe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0028",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 127.85,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-18",
+   "authorized_date": "2026-09-18",
+   "name": "UNITED AIRLINES",
+   "merchant_name": "United Airlines",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0029",
+   "personal_finance_category": {
+    "primary": "TRAVEL",
+    "detailed": "TRAVEL_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 92.11,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-20",
+   "authorized_date": "2026-09-20",
+   "name": "STARBUCKS",
+   "merchant_name": "Starbucks",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0030",
+   "personal_finance_category": {
+    "primary": "FOOD_AND_DRINK",
+    "detailed": "FOOD_AND_DRINK_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-25",
+   "authorized_date": "2026-09-25",
+   "name": "TRANSFER TO SAVINGS",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0031",
+   "personal_finance_category": {
+    "primary": "TRANSFER_OUT",
+    "detailed": "TRANSFER_OUT_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_sav_1111",
+   "amount": -1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-25",
+   "authorized_date": "2026-09-25",
+   "name": "TRANSFER FROM CHECKING",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0032",
+   "personal_finance_category": {
+    "primary": "TRANSFER_IN",
+    "detailed": "TRANSFER_IN_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 12,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-09-28",
+   "authorized_date": "2026-09-28",
+   "name": "MONTHLY SERVICE FEE",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0033",
+   "personal_finance_category": {
+    "primary": "BANK_FEES",
+    "detailed": "BANK_FEES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -8100,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-03",
+   "authorized_date": "2026-10-03",
+   "name": "ACME CORP INVOICE PAYMENT",
+   "merchant_name": "Acme Corp",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0034",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -3600,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-15",
+   "authorized_date": "2026-10-15",
+   "name": "STRIPE TRANSFER",
+   "merchant_name": "Stripe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0035",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 2200,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-01",
+   "authorized_date": "2026-10-01",
+   "name": "WEWORK MEMBERSHIP",
+   "merchant_name": "WeWork",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0036",
+   "personal_finance_category": {
+    "primary": "RENT_AND_UTILITIES",
+    "detailed": "RENT_AND_UTILITIES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 519.92,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-05",
+   "authorized_date": "2026-10-05",
+   "name": "OPENAI API",
+   "merchant_name": "OpenAI",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0037",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 156.8,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-08",
+   "authorized_date": "2026-10-08",
+   "name": "AMAZON WEB SERVICES",
+   "merchant_name": "Amazon Web Services",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0038",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 54.99,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-12",
+   "authorized_date": "2026-10-12",
+   "name": "ADOBE CREATIVE CLOUD",
+   "merchant_name": "Adobe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0039",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 130.26,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-18",
+   "authorized_date": "2026-10-18",
+   "name": "UNITED AIRLINES",
+   "merchant_name": "United Airlines",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0040",
+   "personal_finance_category": {
+    "primary": "TRAVEL",
+    "detailed": "TRAVEL_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 42.73,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-20",
+   "authorized_date": "2026-10-20",
+   "name": "STARBUCKS",
+   "merchant_name": "Starbucks",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0041",
+   "personal_finance_category": {
+    "primary": "FOOD_AND_DRINK",
+    "detailed": "FOOD_AND_DRINK_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-25",
+   "authorized_date": "2026-10-25",
+   "name": "TRANSFER TO SAVINGS",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0042",
+   "personal_finance_category": {
+    "primary": "TRANSFER_OUT",
+    "detailed": "TRANSFER_OUT_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_sav_1111",
+   "amount": -1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-25",
+   "authorized_date": "2026-10-25",
+   "name": "TRANSFER FROM CHECKING",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0043",
+   "personal_finance_category": {
+    "primary": "TRANSFER_IN",
+    "detailed": "TRANSFER_IN_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 12,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-10-28",
+   "authorized_date": "2026-10-28",
+   "name": "MONTHLY SERVICE FEE",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0044",
+   "personal_finance_category": {
+    "primary": "BANK_FEES",
+    "detailed": "BANK_FEES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -6200,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-03",
+   "authorized_date": "2026-11-03",
+   "name": "ACME CORP INVOICE PAYMENT",
+   "merchant_name": "Acme Corp",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0045",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": -2400,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-15",
+   "authorized_date": "2026-11-15",
+   "name": "STRIPE TRANSFER",
+   "merchant_name": "Stripe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0046",
+   "personal_finance_category": {
+    "primary": "INCOME",
+    "detailed": "INCOME_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 2200,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-01",
+   "authorized_date": "2026-11-01",
+   "name": "WEWORK MEMBERSHIP",
+   "merchant_name": "WeWork",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0047",
+   "personal_finance_category": {
+    "primary": "RENT_AND_UTILITIES",
+    "detailed": "RENT_AND_UTILITIES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 513.6,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-05",
+   "authorized_date": "2026-11-05",
+   "name": "OPENAI API",
+   "merchant_name": "OpenAI",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0048",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 164.65,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-08",
+   "authorized_date": "2026-11-08",
+   "name": "AMAZON WEB SERVICES",
+   "merchant_name": "Amazon Web Services",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0049",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 54.99,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-12",
+   "authorized_date": "2026-11-12",
+   "name": "ADOBE CREATIVE CLOUD",
+   "merchant_name": "Adobe",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0050",
+   "personal_finance_category": {
+    "primary": "GENERAL_SERVICES",
+    "detailed": "GENERAL_SERVICES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 110.3,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-18",
+   "authorized_date": "2026-11-18",
+   "name": "UNITED AIRLINES",
+   "merchant_name": "United Airlines",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0051",
+   "personal_finance_category": {
+    "primary": "TRAVEL",
+    "detailed": "TRAVEL_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 69.74,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-20",
+   "authorized_date": "2026-11-20",
+   "name": "STARBUCKS",
+   "merchant_name": "Starbucks",
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0052",
+   "personal_finance_category": {
+    "primary": "FOOD_AND_DRINK",
+    "detailed": "FOOD_AND_DRINK_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-25",
+   "authorized_date": "2026-11-25",
+   "name": "TRANSFER TO SAVINGS",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0053",
+   "personal_finance_category": {
+    "primary": "TRANSFER_OUT",
+    "detailed": "TRANSFER_OUT_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_sav_1111",
+   "amount": -1000,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-25",
+   "authorized_date": "2026-11-25",
+   "name": "TRANSFER FROM CHECKING",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0054",
+   "personal_finance_category": {
+    "primary": "TRANSFER_IN",
+    "detailed": "TRANSFER_IN_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 12,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-11-28",
+   "authorized_date": "2026-11-28",
+   "name": "MONTHLY SERVICE FEE",
+   "merchant_name": null,
+   "pending": false,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0055",
+   "personal_finance_category": {
+    "primary": "BANK_FEES",
+    "detailed": "BANK_FEES_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  },
+  {
+   "account_id": "acc_chk_0000",
+   "amount": 89.5,
+   "iso_currency_code": "USD",
+   "unofficial_currency_code": null,
+   "date": "2026-12-10",
+   "authorized_date": "2026-12-10",
+   "name": "UBER",
+   "merchant_name": "Uber",
+   "pending": true,
+   "payment_channel": "online",
+   "transaction_id": "tx_sandbox_0056",
+   "personal_finance_category": {
+    "primary": "TRANSPORTATION",
+    "detailed": "TRANSPORTATION_OTHER",
+    "confidence_level": "HIGH"
+   },
+   "category": null
+  }
+ ],
+ "modified": [],
+ "removed": [],
+ "has_more": false,
+ "next_cursor": "mock-cursor"
+}
