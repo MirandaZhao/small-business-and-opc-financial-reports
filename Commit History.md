@@ -1,141 +1,141 @@
 # Youshu Commit History / 有数提交历史
 
-[English](#english) · [Original commit messages](#original-commit-messages) · [中文](#中文) · [历史版本说明原文](#历史版本说明原文)
+[English](#english) · [Development periods](#development-periods) · [Original commit messages](#original-commit-messages) · [中文](#中文) · [开发阶段概览](#开发阶段概览) · [历史版本说明原文](#历史版本说明原文)
 
 ## English
 
-This document records **all 82 commits reachable from `main` at the snapshot below**, preserving their original subjects and complete bodies. The English and Chinese summaries organize those records into development periods. Earlier version notes are retained with their historical source links.
+**September 22 – December 13, 2026 · 92 commits on `main`** · [View history on GitHub](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commits/e711d7d0a7650079e936164484ba140aaa039de0)
 
-- **Repository:** [MirandaZhao/OPC-Auto-Finance-Report](https://github.com/MirandaZhao/OPC-Auto-Finance-Report); branch: `main`.
-- **Coverage:** 2026-09-22 to 2026-11-27, using committer timestamps in Asia/Shanghai (UTC+08:00).
-- **Snapshot:** [b4b5715](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/b4b57154340a02112355e58b595370529424a169) (`b4b57154340a02112355e58b595370529424a169`), committed 2026-11-27 00:01:08 UTC+08:00.
-- **Count:** 82 original commit records, ordered from oldest to newest.
-- **Prepared:** 2026-11-27. Commits after this snapshot, including any later commit that publishes this regenerated file, are outside its scope.
-- **Source:** [GitHub commit list at the pinned snapshot](https://api.github.com/repos/MirandaZhao/OPC-Auto-Finance-Report/commits?sha=b4b57154340a02112355e58b595370529424a169&per_page=100&page=1).
+Youshu helps small business owners and solo founders analyze cash flow. Owners can link multiple supported U.S. bank accounts through Plaid or upload statements manually. They can trace monthly totals back to the individual transactions, then model how revenue, expenses and customer payment timing affect cash balances over six months. This helps owners without a dedicated finance team anticipate cash shortages and plan spending.
 
-**How this document was prepared:** The period summaries are written from the recorded commit messages. They distinguish application changes from documentation, packaging and cleanup. The original messages below retain wording, spelling and full bodies; only line endings are normalized for Markdown. Test results and pending work are attributed to the historical messages that report them. Regenerating this history does not rerun the software tests or establish a new deployment.
+- Repository · [MirandaZhao/small-business-and-opc-financial-reports](https://github.com/MirandaZhao/small-business-and-opc-financial-reports)
+- Snapshot · [e711d7d0a7650079e936164484ba140aaa039de0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e711d7d0a7650079e936164484ba140aaa039de0) · 2026-12-13 23:42:42 UTC+08:00
+- Author accounts · [MirandaZhao](https://github.com/MirandaZhao) authored 85 commits, including 2 merges. [Zidiefeng](https://github.com/Zidiefeng) authored 7.
+
+### How owners check cash flow
+
+| Task | What the owner can do |
+| --- | --- |
+| [Connect via Plaid](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82) | Import posted transactions from linked banks without downloading a separate file from each bank. |
+| [Upload statements](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711) | Add CSV, Excel or PDF files without connecting a bank account. |
+| [Verify totals](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/55ebf584467ed745352dad642397352ee40b76e3) | Check Bank of America statement totals and skip duplicate imports. |
+| [Trace expenses](README.md#sample-cash-report) | Open a category to see which payments caused a rise in monthly spending. |
+| [Plan ahead](README.md#what-if-a-customer-pays-30-days-late) | See which month has the lowest projected cash balance if customers pay 30 days late. |
 
 ### Development periods
 
-| Period (UTC+08:00) | Commits | Summary |
-|---|---:|---|
-| 2026-11-27 | 1 | Keep one current download for testers |
-| 2026-11-26 | 6 | Add Bank of America imports, publish v0.4.0 and restore the previous README |
-| 2026-11-19 | 3 | Read reports in English or Chinese and preview them before importing statements |
-| 2026-11-17 | 3 | Put English first in project guides, clean up templates and document earlier changes |
-| 2026-11-02 | 2 | Explain report creation and add README visuals |
-| 2026-11-01 | 30 | Update the dashboard, distribute v0.3.1 and organize documentation |
-| 2026-10-26 | 2 | Clarify validation coverage and deployment steps |
-| 2026-10-22 to 2026-10-23 | 4 | Publish bilingual prototype explanations while application materials remained pending |
-| 2026-09-28 to 2026-10-10 | 16 | Expand design, evaluation and operating guidance |
-| 2026-09-22 | 15 | Establish the initial project and documentation |
-| **Total** | **82** | |
+| Period in 2026 | Commits | Entries | What the change made possible |
+| --- | ---: | --- | --- |
+| Dec 13 | 9 | [84–92](#84--3b75c38) | [Import transactions from multiple banks through Plaid](#en-84) |
+| Nov 27 | 2 | [82–83](#82--b4b5715) | [Open and test the offline app from one download](#en-82) |
+| Nov 26 | 6 | [76–81](#76--55ebf58) | [Check imported payments against bank totals](#en-76) |
+| Nov 19 | 3 | [73–75](#73--0a8a54a) | [Switch languages and keep original transaction details](#en-73) |
+| Nov 17 | 3 | [70–72](#70--bf2b5f0) | [Find setup instructions and trace changes to their authors](#en-70) |
+| Nov 2 | 2 | [68–69](#68--8e48d35) | [Preview a report before importing financial records](#en-68) |
+| Nov 1 | 30 | [38–67](#38--3d096cf) | [Turn statement files into reports on the owner’s device](#en-38) |
+| Oct 26 | 2 | [36–37](#36--0f9a83b) | [See which financial calculations the tests covered](#en-36) |
+| Oct 22–23 | 4 | [32–35](#32--ac54bb9) | [Distinguish cash on hand from accounting profit](#en-32) |
+| Sep 28 – Oct 10 | 16 | [16–31](#16--3dfa0eb) | [Check how the software calculates financial scores](#en-16) |
+| Sep 22 | 15 | [01–15](#01--4e0e0e6) | [Explore a sample report and a six-month cash forecast](#en-01) |
+| **Total** | **92** | **01–92** | |
 
-### 2026-11-27 | Keep one current download for testers
+<a id="en-84"></a>
 
-1 commit.
+### 2026-12-13 · Import transactions from multiple banks through Plaid
 
-- Remove the v0.3.1 ZIP and point the English and Chinese README download links and extraction instructions to v0.4.0 so testers can open the current app. [b4b5715](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/b4b57154340a02112355e58b595370529424a169).
+- Zidiefeng built the Plaid connector to retrieve posted U.S. dollar transactions from multiple linked banks in a single import. This saves owners from downloading and combining statements from each bank by hand. [3b75c38](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3b75c3895e86a77cf2826325b15fa982c849f468), [6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82)
+- Youshu checks linked accounts and transactions for duplicates. Both Plaid imports and manually uploaded statements use the same review screen, so owners can check the figures before adding them to the ledger. [3b75c38](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3b75c3895e86a77cf2826325b15fa982c849f468), [6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82)
+- Mapping rent and software fees to the report’s spending categories corrected a case in which fixed spending appeared as 0%. This helps owners decide how much to set aside for recurring bills. [4f41b83](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/4f41b83807e18e9752eadf6603a93c1ea3b14f02)
+- Owners can disconnect banks individually. If an import fails, Youshu explains the error in English or Chinese so the owner can retry without restarting the server. [5232d69](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/5232d69479b80f1c4cb092e09130df2fec2cc3f3), [38e3749](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/38e3749fceafd86948911b41cc7f9dd8fea9ee01), [6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82)
+- MirandaZhao merged the Plaid connector and the setup guide into main. The guide explains how to run Plaid with a local server in v0.5.0. The v0.4.0 ZIP still supports offline file imports. [0d0cbed](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0d0cbedbd41c4fc4db237c88fb77eb27b80270ec), [fc80c0a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/fc80c0a696aa61aa8daadf35fdd01be604003ef8), [57cd153](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/57cd1532630a6510972008017094d061520ddfc4), [e711d7d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e711d7d0a7650079e936164484ba140aaa039de0)
 
-### 2026-11-26 | Add Bank of America imports, publish v0.4.0 and restore the previous README
+<a id="en-82"></a>
 
-6 commits.
+### 2026-11-27 · Open and test the offline app from one download
 
-- Import Bank of America USD checking PDFs and check the entries against the statement totals and balances. Users can review their dollar transactions in English or Chinese and keep them separate from CNY records. [55ebf58](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/55ebf584467ed745352dad642397352ee40b76e3).
+- MirandaZhao directed both the English and Chinese download links to the same package. Owners following either guide now open the version that matches the instructions. [b4b5715](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/b4b57154340a02112355e58b595370529424a169)
+- The package includes the app, guide and settings. A check on the unpacked files confirmed that the app could read sample dollar and yuan statements offline. [37c4214](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/37c4214bf81627c1cceaced25116ad2885fb8501)
 
-- Publish the bilingual v0.4.0 download and link it from both README sections so users can open USD reports offline. Record the import feature in the commit history. [44c076a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/44c076af3510378a6ace5dfbbc7a377f439e49f8).
+<a id="en-76"></a>
 
-- Restore the README that preceded the v0.4.0 release, including its download link to v0.3.1. The v0.4.0 package remains available in the repository. [313dbc1](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/313dbc1578cd6f8c0cdb04308cb49ac595e089c4).
+### 2026-11-26 · Check imported payments against bank totals
 
-- Document the restoration of the earlier README and its v0.3.1 download link in the bilingual commit archive. [a25d0ee](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a25d0ee94600f1081d9423c674e226aa7beb349e).
+- Youshu reads text-based Bank of America checking account PDFs on the owner’s device. It checks receipts and payments against statement totals and opening and closing balances, helping catch missing transactions before they affect a report. [55ebf58](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/55ebf584467ed745352dad642397352ee40b76e3)
+- Skipping duplicate statements keeps a second upload from inflating receipts or expenses. Separate ledgers keep dollars and yuan apart in saved reports and restored backups. [55ebf58](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/55ebf584467ed745352dad642397352ee40b76e3)
+- The bilingual guide names the supported banks and payment services. Owners can check whether their statement type is listed and see how to open a dollar report offline. [44c076a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/44c076af3510378a6ace5dfbbc7a377f439e49f8), [7009d1d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7009d1d78f9f7dfdbe7d748eb8b9af31163de18b)
 
-- List BOA, BOB and CMB in the opening sentence of the English README and use the name WeChat Pay so readers can recognize their statement sources. [7009d1d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7009d1d78f9f7dfdbe7d748eb8b9af31163de18b).
+<a id="en-73"></a>
 
-- Record the bank names and WeChat Pay wording in the bilingual commit history so readers can trace the English introduction to its original change. [ad664f1](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ad664f1ac500a2d196f859f4036287c4bafe2742).
+### 2026-11-19 · Switch languages and keep original transaction details
 
-### 2026-11-19 | Read reports in English or Chinese and preview them before importing statements
+- Owners can switch the charts, statements and exports between English and Chinese. Youshu keeps the bank’s original names and descriptions, so a reader can still match an unfamiliar charge to the statement. [0a8a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a)
+- Youshu remembers the language the reader chose. English and Chinese demos let owners compare report labels before importing their own records. [0a8a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a), [a99f930](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/a99f930f69681480f9556d5101296e67aa2b0908)
 
-3 commits.
+<a id="en-70"></a>
 
-- Add a language switch to example reports and personal reports, remember the reader’s choice, and include the bilingual app in the offline download. Readers can view charts, financial statements, transaction details and exports in their chosen language while matching imported names and descriptions to the source statement. [0a8a54a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a).
+### 2026-11-17 · Find setup instructions and trace changes to their authors
 
-- Place a 17.5-second demo at the start of each README language section, with a GIF preview and an MP4 download. Visitors can see a cash forecast and trace an expense to its source before importing their own statements. [a99f930](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a99f930f69681480f9556d5101296e67aa2b0908).
+- Putting English first in six bilingual guides makes it easier for English speakers to find setup steps, data handling instructions and test results. [bf2b5f0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/bf2b5f0f65add75797e7c08f530d2a32e6b25be0)
+- The history links each message to the author’s account, timestamp and commit ID, so readers can trace a summary to the change itself. [d7024b2](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/d7024b2054ecd3d0d03f9c091dd8a3c46b5ffa32)
 
-- Document the bilingual reports and README demos in the English and Chinese commit archive so readers can locate the original changes. [9767423](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/97674238d7607438e1bcbc20093e0a24d9d409ec).
+<a id="en-68"></a>
 
-### 2026-11-17 | Put English first in project guides, clean up templates and document earlier changes
+### 2026-11-02 · Preview a report before importing financial records
 
-3 commits.
+- The guide walks an owner through a sample business and then explains how to build a report from statements. Owners can practice before using private records. [8e48d35](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8e48d3557e9de39f53d3ec5f0f09ea9330833add)
+- Short animations show how to open Youshu, import a statement and view a cash forecast. A user can compare each screen with the example to check progress during setup. [e0cc130](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e0cc130ff72d048a5ab163e309fe034c9e943fe5)
 
-- Move English ahead of Chinese in six project documents, update navigation and positional references, and retain the original commit messages. Third-party license files, application files and the downloadable ZIP remain unchanged. [bf2b5f0](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/bf2b5f0f65add75797e7c08f530d2a32e6b25be0).
+<a id="en-38"></a>
 
-- Delete the templates/file path. [9b3db4f](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9b3db4fd77c25a47bf0cf4b47fcc469142a9f639).
+### 2026-11-01 · Turn statement files into reports on the owner’s device
 
-- Publish the original messages, author accounts, timestamps and commit links for the 71 changes through November 17 so readers can check the development summaries against the GitHub record. [d7024b2](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/d7024b2054ecd3d0d03f9c091dd8a3c46b5ffa32).
+- MirandaZhao added local processing for CSV, Excel and PDF files. Owners can generate a report in the browser without uploading statements to a website. [8bbdf22](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8bbdf22f2771c412a2128b54eb4c0dcb35c3522c), [002a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711)
+- The financial templates show how to arrange transaction data for import. Owners can follow a working example when preparing their own spreadsheet. [960dffd](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/960dffd9d8ec72ce74b813888ed121c2ac83a75c)
+- Owners can open the downloaded app in a browser, explore a sample business and then create their own report. No installation or registration is required. [7933c62](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7933c62227ea127fcbdfba0bbf4888b7777aac08), [002a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711)
+- The bilingual evaluation lists which features the project tested and where those checks ended. A reader can see what still needs verification before relying on a report. [c9adf3e](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/c9adf3e56298214e4be698ebc7816e9649400505)
 
-### 2026-11-02 | Explain report creation and add README visuals
+<a id="en-36"></a>
 
-2 commits.
+### 2026-10-26 · See which financial calculations the tests covered
 
-- Explain how users can explore sample businesses and build a report from statements. [8e48d35](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8e48d3557e9de39f53d3ec5f0f09ea9330833add).
+- MirandaZhao documented 28 local checks. The report shows which cash balances, forecast limits and exported figures the tests covered and which areas still needed review. [ce79a3c](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8)
+- The setup guide shows what a successful local preview looks like at each step. This gives the project owner a way to spot setup problems before publishing the dashboard. [0f9a83b](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0f9a83b478ba161e0f7b24484fbe0f46d37978df)
 
-- Publish Chinese and English covers and GIFs for sample businesses, statement imports, cash-flow forecasting and opening the app, using the asset paths already referenced by the README. [e0cc130](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e0cc130ff72d048a5ab163e309fe034c9e943fe5).
+<a id="en-32"></a>
 
-### 2026-11-01 | Update the dashboard, distribute v0.3.1 and organize documentation
+### 2026-10-22 to 2026-10-23 · Distinguish cash on hand from accounting profit
 
-30 commits.
+- A worked example shows why a profitable business may still struggle to pay bills. A sale can appear as revenue before the customer pays the invoice. [ac54bb9](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ac54bb909fe8f073b07f4f23bcae44bffe4057c3)
+- The bilingual guide identifies which demo was ready to use and which prototype files were still pending. Users can follow the example with the files available. [097e045](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/097e045d1bb179d0ac885dc9144f4816c10bf6ad), [9deb102](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/9deb102d235f43c7dc07dfa80e232dc2729d1892)
 
-- Update the dashboard for example exploration and personal reports, add local statement-processing components, and provide financial templates for data preparation and imports. [7933c62](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7933c62227ea127fcbdfba0bbf4888b7777aac08), [8bbdf22](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8bbdf22f2771c412a2128b54eb4c0dcb35c3522c), [960dffd](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/960dffd9d8ec72ce74b813888ed121c2ac83a75c).
+<a id="en-16"></a>
 
-- Publish bilingual v0.3.1 evaluation and deployment documents, improve workflow guidance, and standardize the EVALUATION.md and WORKFLOW.md filenames. [c9adf3e](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/c9adf3e56298214e4be698ebc7816e9649400505), [dd65c1c](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/dd65c1c01319dcb398e60bab872327c6e78e78c2), [aab2119](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/aab2119abb84a90334123cbffe2d06aa0e6a697c), [373e5fc](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/373e5fcff53b52b761aaa87a0d3021f1b7afe129).
+### 2026-09-28 to 2026-10-10 · Check how the software calculates financial scores
 
-- Record distribution of the v0.3.1 software package with statement imports, financial reports and bilingual documentation, and improve the README's ZIP download link. [002a54a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711), [9147e9b](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9147e9b2fb2c2fe271c7e1bb684e62fda66102cb).
+- The design guide lists the formulas and thresholds behind financial scores. An owner can check why a warning appeared and whether the threshold fits the business. [fe19175](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/fe19175406ee3b3392afaf6a08fd438c82c07eda), [09859b8](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/09859b8cc8f9640cf39c32eae898ca581cd38a63)
+- The evaluation explains how to reproduce checks on cash balances, CSV imports and scores. Reviewers can use these steps to investigate a discrepancy. [75d2030](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/75d2030ced6a23e65e11af2ca68ac49b3f76ae0d), [3ec6056](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3ec6056f85a2d76b1dd2852b7d730463431663f2)
+- The release checklist ties data imports to testing and recordkeeping. Contributors can check the import steps and document changes before distributing the app. [e07ea6c](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e07ea6ce6f7f0a7f2d6f95e42b739b272aad20a7)
 
-- Refine README wording and screenshots and update the commit-history document. The complete records also retain the day's individual deletions, renames and uploads. [5aeaee6](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/5aeaee6c5e4237238abd842e5d6bf7cb55a1b8f5), [bd4dd64](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/bd4dd64262d0d151477ae9119ba78de7be06ae30), [86cf00d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/86cf00dafb5bf21d098584ec2e0692e5f49cff46), [0b01624](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0b01624b5bdd5a7957433d5b7bfac73c7359e509).
+<a id="en-01"></a>
 
-### 2026-10-26 | Clarify validation coverage and deployment steps
+### 2026-09-22 · Explore a sample report and a six-month cash forecast
 
-2 commits.
+- MirandaZhao published a sample report and documented the scoring rules. A reader can trace a risk alert back to the financial figures that triggered it. [1eb0a78](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc), [cf3aa8d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a)
+- The six-month forecast lets owners vary income, customer payments and expenses. Changing one assumption at a time shows which months may need a larger cash reserve. [1eb0a78](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc), [35d5750](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/35d575042032cd7460471c0803b39ba06d5d9b5a)
+- An evaluation checklist pairs automated tests with a visual review. A reader can check both the calculations and how the sample report presents them. [e7d09f1](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e7d09f131816067402407846736093fd7120f860), [cf3aa8d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a)
 
-- Replace TEST.md with a reported 28-check evaluation covering scenario structure, cash history, the accrual bridge, financial statements, forecast boundaries, detail types, CSV output and interactions. The message distinguishes local Node.js 23/24 runs from a supplied Node.js 22/24 Actions matrix that had not run. [ce79a3c](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8).
+### What the project tested
 
-- Replace DEPLOY.md with a bilingual walkthrough for local preview, repository checks, GitHub Pages setup and release recording. This is a documentation update, not evidence of completed hosting. [0f9a83b](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0f9a83b478ba161e0f7b24484fbe0f46d37978df).
+These results come from the project records on the dates shown.
 
-### 2026-10-22 to 2026-10-23 | Publish bilingual prototype explanations while application materials remained pending
+| Date | Reported checks | Source |
+| --- | --- | --- |
+| Sep 22 | The original version notes report that all 14 calculation tests passed. | [35d5750](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/35d575042032cd7460471c0803b39ba06d5d9b5a) |
+| Oct 26 | The 28 local checks covered cash balances, forecast limits, 120 types of report detail and CSV exports. The GitHub workflow was still pending. | [ce79a3c](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8) |
+| Nov 27 | The unpacked v0.4.0 application read sample USD and CNY statements offline. | [37c4214](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/37c4214bf81627c1cceaced25116ad2885fb8501) |
+| Dec 13 | Tests covered merged bank records, duplicate entries and disconnection using a simulated bank connection. | [6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82) |
 
-4 commits.
-
-- Publish only docs/TECHNICAL_SUMMARY.md to explain cash surplus, accounting profit, net margin, cash runway, synthetic scenarios and validation boundaries. The message marks the matching application and supporting artifacts as pending upload at that time. [ac54bb9](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ac54bb909fe8f073b07f4f23bcae44bffe4057c3).
-
-- Revise and then replace README with Chinese-first, English-second explanations, as recorded in those historical messages. Distinguish the published manufacturing example from the prepared OPC AI prototype, explain setup and limits, and retain the stated pending status of matching application materials. [097e045](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/097e045d1bb179d0ac885dc9144f4816c10bf6ad), [8e20169](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8e2016934daff5ee692a4073a97829958ec0a25d).
-
-- Publish DEPLOY.md and docs/DEPLOYMENT.md for local preview, GitHub Pages setup and deployment recording. The message explicitly states that only documents were published, without changing hosting settings or claiming a successful deployment. [9deb102](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9deb102d235f43c7dc07dfa80e232dc2729d1892).
-
-### 2026-09-28 to 2026-10-10 | Expand design, evaluation and operating guidance
-
-16 commits.
-
-- Expand design documentation on architecture, data models, scoring rules, financial definitions, calculation details and thresholds. [3dfa0eb](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3dfa0ebd528473dd6e4545990e344f049c3bd72e), [fe19175](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/fe19175406ee3b3392afaf6a08fd438c82c07eda), [09859b8](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/09859b8cc8f9640cf39c32eae898ca581cd38a63).
-
-- Add and expand evaluation reports with recorded results, coverage, reproduction steps, limitations and recommendations, including cash-flow reconciliation, CSV imports and scoring. [e46e9c4](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e46e9c41987be39843d7688dff18c7511fdcad4e), [75d2030](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/75d2030ced6a23e65e11af2ca68ac49b3f76ae0d), [3ec6056](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3ec6056f85a2d76b1dd2852b7d730463431663f2), [3bd7554](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3bd75549318c839c7be5e71380ee1df589f472ce).
-
-- Expand static-hosting and GitHub Pages instructions, including environment, data handling and custom-domain guidance. [15d7b57](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/15d7b57d788ba1a4b6f3012e2b5899f56b1944c8), [257a714](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/257a7147dd75e009a61b6e270df08fffe1782554), [556c430](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/556c430aec2365da6968366637e88d808d4d115b).
-
-- Improve README explanations, usage limits and contribution guidance, and clarify data-import, development and release workflows. [2ab3fa4](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/2ab3fa470f41e79d0d54f880b306952d6802ea44), [82f7a4a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/82f7a4aabe9e17281389cea0cebd39ded4bd546c), [a9a8d50](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a9a8d5007d321422c22d17817cb535ca97c9097a), [e07ea6c](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e07ea6ce6f7f0a7f2d6f95e42b739b272aad20a7).
-
-### 2026-09-22 | Establish the initial project and documentation
-
-15 commits.
-
-- Initialize the repository and add a sample finance report for review. [4e0e0e6](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/4e0e0e6f8c3112e9087b36ffdc9c5855be0c6964), [cf3aa8d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a), [21d2830](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/21d2830225e98a7d97a84d32e9a99802902e8f3f).
-
-- Add design documentation describing objectives, architecture, data models, scoring, advice generation, forecasting, rendering and known limitations. [1eb0a78](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc).
-
-- Create evaluation and static-HTML deployment documents and extend the release workflow with changelog and test steps. [e7d09f1](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e7d09f131816067402407846736093fd7120f860), [9f7a986](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9f7a9862c91a1d523ae24b25b1edd4c2eadb6fee), [f2e97ac](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/f2e97acbffd2a77517bbab160680a7b988e7d0a6).
-
-- Revise README overview, cash-flow and license explanations, and create an initial commit-history document labeled version 1.0.0. Preserve that historical label without inferring a version sequence from it. [7034f10](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7034f108f3862fce7c57fffbc8d0398de1a87e60), [d0af6cb](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/d0af6cbc8ddd8c8b7b080fdc56919a32228e6419), [87a83f4](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/87a83f4d1b14b3536f449b1d2340852d327eb6db), [35d5750](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/35d575042032cd7460471c0803b39ba06d5d9b5a).
-
-**Version labels:** Historical messages refer to "version 1.0.0", "v0.3.1" and "v0.4.0". Those labels are preserved as recorded; this document does not infer a unified version sequence or Git tags.
+The version labels 1.0.0, v0.3.1, v0.4.0 and v0.5.0 follow the original project records.
 
 ### Historical version notes — reference translation
 
@@ -143,9 +143,9 @@ The notes below translate the original Chinese source excerpts in the [Chinese s
 
 #### v0.3.1 — 2026-11-01
 
-Source: [Commit History.md at 86cf00d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/blob/86cf00dafb5bf21d098584ec2e0692e5f49cff46/Commit%20History.md), the 0.3.1 version-notes subsection.
+Source: [Commit History.md at 86cf00d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/blob/86cf00dafb5bf21d098584ec2e0692e5f49cff46/Commit%20History.md), the 0.3.1 version-notes subsection.
 
-Current release, with Chinese and English documentation.
+At that date, v0.3.1 shipped with Chinese and English documentation.
 
 - Support CSV, Excel, and PDF statement imports; allow multiple imports, import management, and backups in My Report.
 - Open with a fictional example, Xingchen AI Application Studio; switch examples using “Another one,” without installation or registration.
@@ -156,7 +156,7 @@ Current release, with Chinese and English documentation.
 
 #### 1.0.0 — 2026-09-22
 
-Source: [the initial Commit History.md at 35d5750](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/blob/35d575042032cd7460471c0803b39ba06d5d9b5a/Commit%20History.md).
+Source: [the initial Commit History.md at 35d5750](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/blob/35d575042032cd7460471c0803b39ba06d5d9b5a/Commit%20History.md).
 
 First public version.
 
@@ -170,9 +170,7 @@ First public version.
 
 ## Original commit messages
 
-The following 82 entries preserve the original subjects and complete bodies. All records are expanded and ordered from oldest to newest. Each entry includes the full commit hash, GitHub author account when available, committer timestamp in Asia/Shanghai (UTC+08:00), and a link to the recorded change.
-
-Message text is retained as recorded, including historical statements about language order, reported checks and work that was still pending at the time.
+All 92 commits reachable from [the snapshot](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commits/e711d7d0a7650079e936164484ba140aaa039de0) appear below, oldest first. Each entry retains the original subject and body. Times use the committer timestamp in Shanghai (UTC+08:00). The entries describe the project at the time of each change.
 
 ### 2026-09-22
 
@@ -181,7 +179,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `4e0e0e6f8c3112e9087b36ffdc9c5855be0c6964`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 18:23:57 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/4e0e0e6f8c3112e9087b36ffdc9c5855be0c6964)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/4e0e0e6f8c3112e9087b36ffdc9c5855be0c6964)
 
 > Initial commit
 
@@ -190,7 +188,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `7034f108f3862fce7c57fffbc8d0398de1a87e60`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 18:25:38 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7034f108f3862fce7c57fffbc8d0398de1a87e60)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7034f108f3862fce7c57fffbc8d0398de1a87e60)
 
 > Revise README for project overview and functionality
 > 
@@ -201,7 +199,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `87a83f4d1b14b3536f449b1d2340852d327eb6db`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 18:27:01 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/87a83f4d1b14b3536f449b1d2340852d327eb6db)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/87a83f4d1b14b3536f449b1d2340852d327eb6db)
 
 > Update license details in README.md
 
@@ -210,7 +208,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `d0af6cbc8ddd8c8b7b080fdc56919a32228e6419`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 18:30:07 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/d0af6cbc8ddd8c8b7b080fdc56919a32228e6419)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/d0af6cbc8ddd8c8b7b080fdc56919a32228e6419)
 
 > Revise cash flow explanation and remove feature note
 > 
@@ -221,7 +219,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `3466b1702428f36ed17bb651eac41eed17a7c0db`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 18:38:21 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3466b1702428f36ed17bb651eac41eed17a7c0db)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3466b1702428f36ed17bb651eac41eed17a7c0db)
 
 > Update README by revising sections
 > 
@@ -232,7 +230,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `1eb0a788c36553a8f384a5e51e71db57d67d28bc`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 18:57:46 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc)
 
 > Add system design documentation
 > 
@@ -243,7 +241,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `8e910685ce18227482fb0ae6c5b23850298fb069`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:03:50 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8e910685ce18227482fb0ae6c5b23850298fb069)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8e910685ce18227482fb0ae6c5b23850298fb069)
 
 > Update workflow documentation for release process
 
@@ -252,7 +250,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `f2e97acbffd2a77517bbab160680a7b988e7d0a6`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:06:10 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/f2e97acbffd2a77517bbab160680a7b988e7d0a6)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/f2e97acbffd2a77517bbab160680a7b988e7d0a6)
 
 > Enhance release workflow documentation
 > 
@@ -263,7 +261,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `41595cb20c5bde3a106a6f36fc2eb8f71ebdb034`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:06:58 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/41595cb20c5bde3a106a6f36fc2eb8f71ebdb034)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/41595cb20c5bde3a106a6f36fc2eb8f71ebdb034)
 
 > Rename workflow to workflow.md
 
@@ -272,7 +270,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `e7d09f131816067402407846736093fd7120f860`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:18:33 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e7d09f131816067402407846736093fd7120f860)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e7d09f131816067402407846736093fd7120f860)
 
 > Create testing and evaluation report in TEST.md
 > 
@@ -283,7 +281,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `9f7a9862c91a1d523ae24b25b1edd4c2eadb6fee`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:27:17 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9f7a9862c91a1d523ae24b25b1edd4c2eadb6fee)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/9f7a9862c91a1d523ae24b25b1edd4c2eadb6fee)
 
 > Create deployment instructions in DEPLOY.md
 > 
@@ -294,7 +292,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:29:31 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a)
 
 > sample finance report for review
 
@@ -303,7 +301,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `43fdb2967d505d70e3d41b50cd5f51d92c1f6e20`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:34:26 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/43fdb2967d505d70e3d41b50cd5f51d92c1f6e20)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/43fdb2967d505d70e3d41b50cd5f51d92c1f6e20)
 
 > Update README to revise Chart.js reference
 > 
@@ -314,7 +312,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `21d2830225e98a7d97a84d32e9a99802902e8f3f`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:35:03 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/21d2830225e98a7d97a84d32e9a99802902e8f3f)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/21d2830225e98a7d97a84d32e9a99802902e8f3f)
 
 > Add files via upload
 
@@ -323,7 +321,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `35d575042032cd7460471c0803b39ba06d5d9b5a`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-22 19:56:56 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/35d575042032cd7460471c0803b39ba06d5d9b5a)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/35d575042032cd7460471c0803b39ba06d5d9b5a)
 
 > Add initial commit history for version 1.0.0
 
@@ -334,7 +332,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `3dfa0ebd528473dd6e4545990e344f049c3bd72e`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-28 22:22:44 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3dfa0ebd528473dd6e4545990e344f049c3bd72e)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3dfa0ebd528473dd6e4545990e344f049c3bd72e)
 
 > Revise design document for adding system operation and key design decisions
 > 
@@ -345,7 +343,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `e46e9c41987be39843d7688dff18c7511fdcad4e`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-28 22:28:08 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e46e9c41987be39843d7688dff18c7511fdcad4e)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e46e9c41987be39843d7688dff18c7511fdcad4e)
 
 > Add testing evaluation report for calculation engine for test efficiency and accuracy
 > 
@@ -356,7 +354,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `15d7b57d788ba1a4b6f3012e2b5899f56b1944c8`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-28 22:41:37 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/15d7b57d788ba1a4b6f3012e2b5899f56b1944c8)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/15d7b57d788ba1a4b6f3012e2b5899f56b1944c8)
 
 > Update DEPLOY.md with static hosting options for user convenience
 > 
@@ -369,7 +367,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `fe19175406ee3b3392afaf6a08fd438c82c07eda`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-29 23:48:45 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/fe19175406ee3b3392afaf6a08fd438c82c07eda)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/fe19175406ee3b3392afaf6a08fd438c82c07eda)
 
 > Enhance design document with financial metrics definition for user reference
 > 
@@ -380,7 +378,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `2ab3fa470f41e79d0d54f880b306952d6802ea44`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-29 23:54:31 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/2ab3fa470f41e79d0d54f880b306952d6802ea44)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/2ab3fa470f41e79d0d54f880b306952d6802ea44)
 
 > Clarify design details in README for user clarification
 > 
@@ -391,7 +389,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `75d2030ced6a23e65e11af2ca68ac49b3f76ae0d`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-09-29 23:59:39 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/75d2030ced6a23e65e11af2ca68ac49b3f76ae0d)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/75d2030ced6a23e65e11af2ca68ac49b3f76ae0d)
 
 > Expand validation results and recommendations in TEST.md
 > 
@@ -404,7 +402,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `6ba27f27891dd4130d07a189348cfca2e9bf0d80`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-01 23:49:20 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/6ba27f27891dd4130d07a189348cfca2e9bf0d80)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6ba27f27891dd4130d07a189348cfca2e9bf0d80)
 
 > Add advanced features to README for user reference
 > 
@@ -415,7 +413,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `257a7147dd75e009a61b6e270df08fffe1782554`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-01 23:58:29 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/257a7147dd75e009a61b6e270df08fffe1782554)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/257a7147dd75e009a61b6e270df08fffe1782554)
 
 > Update deployment guidelines in DEPLOY.md for user acknowledgment of environment setting
 > 
@@ -428,7 +426,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `3ec6056f85a2d76b1dd2852b7d730463431663f2`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-04 23:39:41 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3ec6056f85a2d76b1dd2852b7d730463431663f2)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3ec6056f85a2d76b1dd2852b7d730463431663f2)
 
 > Expand TEST.md with results and reproduction steps to enhance the stable user experience  
 > 
@@ -439,7 +437,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `556c430aec2365da6968366637e88d808d4d115b`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-04 23:45:57 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/556c430aec2365da6968366637e88d808d4d115b)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/556c430aec2365da6968366637e88d808d4d115b)
 
 > Update DEPLOY.md with Github Pages deployment instructions for user easier installment and access
 > 
@@ -450,7 +448,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `09859b8cc8f9640cf39c32eae898ca581cd38a63`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-04 23:57:37 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/09859b8cc8f9640cf39c32eae898ca581cd38a63)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/09859b8cc8f9640cf39c32eae898ca581cd38a63)
 
 > Enhance design document with calculation engine details to help user evaluate the business status in accordance with metrics formula
 > 
@@ -463,7 +461,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `82f7a4aabe9e17281389cea0cebd39ded4bd546c`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-05 23:58:26 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/82f7a4aabe9e17281389cea0cebd39ded4bd546c)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/82f7a4aabe9e17281389cea0cebd39ded4bd546c)
 
 > Update limitations and contribution guidelines in README for user notice before use
 > 
@@ -476,7 +474,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `3bd75549318c839c7be5e71380ee1df589f472ce`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-06 23:54:13 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3bd75549318c839c7be5e71380ee1df589f472ce)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3bd75549318c839c7be5e71380ee1df589f472ce)
 
 > Update the testing and evaluation report for user easier to access to the conclusions, limitations, and recommendations for future improvements.
 > 
@@ -487,7 +485,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `a9a8d5007d321422c22d17817cb535ca97c9097a`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-06 23:59:41 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a9a8d5007d321422c22d17817cb535ca97c9097a)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/a9a8d5007d321422c22d17817cb535ca97c9097a)
 
 > Refine workflow documentation  for readiness improvement
 > 
@@ -500,7 +498,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `7f09f3e6be58dd7a98c560693003c97b9660dfb6`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-10 23:37:58 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7f09f3e6be58dd7a98c560693003c97b9660dfb6)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7f09f3e6be58dd7a98c560693003c97b9660dfb6)
 
 > Revise workflow documentation and user instructions for clarity and structure 
 > 
@@ -511,7 +509,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `e07ea6ce6f7f0a7f2d6f95e42b739b272aad20a7`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-10 23:57:11 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e07ea6ce6f7f0a7f2d6f95e42b739b272aad20a7)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e07ea6ce6f7f0a7f2d6f95e42b739b272aad20a7)
 
 > Update workflow documentation for data import and release
 > 
@@ -524,7 +522,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `ac54bb909fe8f073b07f4f23bcae44bffe4057c3`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-22 00:20:06 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ac54bb909fe8f073b07f4f23bcae44bffe4057c3)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ac54bb909fe8f073b07f4f23bcae44bffe4057c3)
 
 > Add bilingual summary so owners can interpret cash and profit
 > 
@@ -541,7 +539,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `097e045d1bb179d0ac885dc9144f4816c10bf6ad`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-23 00:30:29 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/097e045d1bb179d0ac885dc9144f4816c10bf6ad)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/097e045d1bb179d0ac885dc9144f4816c10bf6ad)
 
 > Clarify demo versions and setup so owners can try the dashboard
 > 
@@ -558,7 +556,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `8e2016934daff5ee692a4073a97829958ec0a25d`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-23 00:46:13 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8e2016934daff5ee692a4073a97829958ec0a25d)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8e2016934daff5ee692a4073a97829958ec0a25d)
 
 > Publish prepared README so owners can review the full OPC AI prototype
 > 
@@ -573,7 +571,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `9deb102d235f43c7dc07dfa80e232dc2729d1892`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-23 01:01:24 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9deb102d235f43c7dc07dfa80e232dc2729d1892)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/9deb102d235f43c7dc07dfa80e232dc2729d1892)
 
 > Add deployment guides so owners can preview and publish the dashboard
 > 
@@ -590,7 +588,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `0f9a83b478ba161e0f7b24484fbe0f46d37978df`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-26 21:56:14 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0f9a83b478ba161e0f7b24484fbe0f46d37978df)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0f9a83b478ba161e0f7b24484fbe0f46d37978df)
 
 > Add steps that show the owner how to preview the dashboard locally and publish it on GitHub Pages
 > 
@@ -605,7 +603,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-10-26 23:07:19 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8)
 
 > Replace TEST.md with a 28-check report that separates verified results from untested areas
 > 
@@ -620,7 +618,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `3d096cf7ec61218f69b2ec96c315126fa6ab288e`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:02:14 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3d096cf7ec61218f69b2ec96c315126fa6ab288e)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3d096cf7ec61218f69b2ec96c315126fa6ab288e)
 
 > Delete docs/template.csv
 
@@ -629,7 +627,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `ddb04a97e3c6f52ae96d6c9ccc4e63d7902c684c`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:02:52 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ddb04a97e3c6f52ae96d6c9ccc4e63d7902c684c)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ddb04a97e3c6f52ae96d6c9ccc4e63d7902c684c)
 
 > Delete docs/TECHNICAL_SUMMARY.md
 
@@ -638,7 +636,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `5623caaccd0cdaabbc1d29161a4da4eb83249419`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:03:35 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/5623caaccd0cdaabbc1d29161a4da4eb83249419)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/5623caaccd0cdaabbc1d29161a4da4eb83249419)
 
 > Delete docs/DEPLOYMENT.md
 
@@ -647,7 +645,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `b7625d2b76709469f5ce6667018a1d9354869520`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:06:37 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/b7625d2b76709469f5ce6667018a1d9354869520)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/b7625d2b76709469f5ce6667018a1d9354869520)
 
 > Create assets folder
 
@@ -656,7 +654,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `ff6ceee04c64828cb7bbe41990e9502f8921c508`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:06:55 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ff6ceee04c64828cb7bbe41990e9502f8921c508)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ff6ceee04c64828cb7bbe41990e9502f8921c508)
 
 > Delete assets/folder
 
@@ -665,7 +663,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `098a91f7edb8a680185f7ea29dbe096228f1847a`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:14:52 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/098a91f7edb8a680185f7ea29dbe096228f1847a)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/098a91f7edb8a680185f7ea29dbe096228f1847a)
 
 > Enhance workflow documentation for user guidance
 > 
@@ -676,7 +674,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `aa71399e0e27954e2a5ac8f4c6e4b48ca89acd70`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:17:04 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/aa71399e0e27954e2a5ac8f4c6e4b48ca89acd70)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/aa71399e0e27954e2a5ac8f4c6e4b48ca89acd70)
 
 > Delete docs/design.md
 
@@ -685,7 +683,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `c9adf3e56298214e4be698ebc7816e9649400505`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:19:52 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/c9adf3e56298214e4be698ebc7816e9649400505)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/c9adf3e56298214e4be698ebc7816e9649400505)
 
 > Add evaluation report so users can review test coverage and limitations
 > 
@@ -696,7 +694,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `dd65c1c01319dcb398e60bab872327c6e78e78c2`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:25:59 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/dd65c1c01319dcb398e60bab872327c6e78e78c2)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/dd65c1c01319dcb398e60bab872327c6e78e78c2)
 
 > Add deployment instructions so users can run and host the app
 > 
@@ -707,7 +705,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `1fab3b051bd81ec2628845d5a20dfe45f1855bc7`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:26:45 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/1fab3b051bd81ec2628845d5a20dfe45f1855bc7)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/1fab3b051bd81ec2628845d5a20dfe45f1855bc7)
 
 > Delete TEST.md
 
@@ -716,7 +714,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `4e8bea36bc9b72fdefe2b70c9504ced133f52ecc`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:27:24 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/4e8bea36bc9b72fdefe2b70c9504ced133f52ecc)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/4e8bea36bc9b72fdefe2b70c9504ced133f52ecc)
 
 > Delete index.html
 
@@ -725,7 +723,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `7933c62227ea127fcbdfba0bbf4888b7777aac08`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:29:08 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7933c62227ea127fcbdfba0bbf4888b7777aac08)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7933c62227ea127fcbdfba0bbf4888b7777aac08)
 
 > Update dashboard so users can explore examples and create personal reports
 > 
@@ -736,7 +734,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `ddd0a095eddeb22c3db1631768a25bdafd65b243`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:30:42 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ddd0a095eddeb22c3db1631768a25bdafd65b243)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ddd0a095eddeb22c3db1631768a25bdafd65b243)
 
 > Create file
 
@@ -745,7 +743,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `8bbdf22f2771c412a2128b54eb4c0dcb35c3522c`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:34:04 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8bbdf22f2771c412a2128b54eb4c0dcb35c3522c)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8bbdf22f2771c412a2128b54eb4c0dcb35c3522c)
 
 > Add local processing components so users can turn statements into reports
 
@@ -754,7 +752,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `54952ce893a667c4e648f4a300a01103ec60b2c2`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:36:25 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/54952ce893a667c4e648f4a300a01103ec60b2c2)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/54952ce893a667c4e648f4a300a01103ec60b2c2)
 
 > Create file
 
@@ -763,7 +761,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `181e9fb58ff02833caf4e3427c8273f1d4e1ae53`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:36:44 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/181e9fb58ff02833caf4e3427c8273f1d4e1ae53)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/181e9fb58ff02833caf4e3427c8273f1d4e1ae53)
 
 > Delete assets/file
 
@@ -772,7 +770,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `960dffd9d8ec72ce74b813888ed121c2ac83a75c`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:38:35 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/960dffd9d8ec72ce74b813888ed121c2ac83a75c)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/960dffd9d8ec72ce74b813888ed121c2ac83a75c)
 
 > Add financial templates to make data preparation and imports easier
 
@@ -781,7 +779,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `aab2119abb84a90334123cbffe2d06aa0e6a697c`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:44:05 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/aab2119abb84a90334123cbffe2d06aa0e6a697c)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/aab2119abb84a90334123cbffe2d06aa0e6a697c)
 
 > Rename evaluation.md to EVALUATION.md
 
@@ -790,7 +788,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `373e5fcff53b52b761aaa87a0d3021f1b7afe129`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:46:14 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/373e5fcff53b52b761aaa87a0d3021f1b7afe129)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/373e5fcff53b52b761aaa87a0d3021f1b7afe129)
 
 > Rename workflow.md to WORKFLOW.md
 
@@ -799,7 +797,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `2628cdf8a7e9511d98427be85a32ffcf82cbf00b`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:54:31 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/2628cdf8a7e9511d98427be85a32ffcf82cbf00b)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/2628cdf8a7e9511d98427be85a32ffcf82cbf00b)
 
 > Revise README so users can understand the app and get started
 > 
@@ -810,7 +808,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `65ba7188f59bbf867c0b6995837328d9030474a9`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:56:33 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/65ba7188f59bbf867c0b6995837328d9030474a9)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/65ba7188f59bbf867c0b6995837328d9030474a9)
 
 > Add files via upload
 
@@ -819,7 +817,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `f71ff6382e256b2c0e692db8550fd015ecf01966`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 19:56:55 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/f71ff6382e256b2c0e692db8550fd015ecf01966)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/f71ff6382e256b2c0e692db8550fd015ecf01966)
 
 > Delete youshu-github-v0.3.1-bilingual.zip
 
@@ -828,7 +826,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `002a54aa76833e56f4d71fdee9cea6f19f0ef711`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 20:00:13 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711)
 
 > Release Youshu v0.3.1 with statement imports, financial reports, and bilingual documentation for user deployment
 
@@ -837,7 +835,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `9147e9b2fb2c2fe271c7e1bb684e62fda66102cb`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 20:09:06 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9147e9b2fb2c2fe271c7e1bb684e62fda66102cb)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/9147e9b2fb2c2fe271c7e1bb684e62fda66102cb)
 
 > Enhance README with clearer descriptions and download link
 > 
@@ -848,7 +846,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `31a25e4531d803fbd1a7c452d75d6519923855dc`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 20:11:29 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/31a25e4531d803fbd1a7c452d75d6519923855dc)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/31a25e4531d803fbd1a7c452d75d6519923855dc)
 
 > Update README description for better clarity
 > 
@@ -859,7 +857,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `5aeaee6c5e4237238abd842e5d6bf7cb55a1b8f5`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 20:22:52 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/5aeaee6c5e4237238abd842e5d6bf7cb55a1b8f5)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/5aeaee6c5e4237238abd842e5d6bf7cb55a1b8f5)
 
 > Update README with grammar fixes and images
 > 
@@ -870,7 +868,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `eaadb8be3bedd1ff10fda839d89ea6ca1b936470`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 20:23:21 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/eaadb8be3bedd1ff10fda839d89ea6ca1b936470)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/eaadb8be3bedd1ff10fda839d89ea6ca1b936470)
 
 > Update README.md by removing an image
 > 
@@ -881,7 +879,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `bd4dd64262d0d151477ae9119ba78de7be06ae30`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 20:36:20 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/bd4dd64262d0d151477ae9119ba78de7be06ae30)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/bd4dd64262d0d151477ae9119ba78de7be06ae30)
 
 > Add additional screenshots to README
 > 
@@ -892,7 +890,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `86cf00dafb5bf21d098584ec2e0692e5f49cff46`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 20:53:46 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/86cf00dafb5bf21d098584ec2e0692e5f49cff46)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/86cf00dafb5bf21d098584ec2e0692e5f49cff46)
 
 > Revise Commit History for clarity and updates
 > 
@@ -903,7 +901,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `0b01624b5bdd5a7957433d5b7bfac73c7359e509`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-01 21:33:30 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0b01624b5bdd5a7957433d5b7bfac73c7359e509)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0b01624b5bdd5a7957433d5b7bfac73c7359e509)
 
 > Update commit history document
 
@@ -914,7 +912,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `8e48d3557e9de39f53d3ec5f0f09ea9330833add`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-02 18:49:57 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8e48d3557e9de39f53d3ec5f0f09ea9330833add)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8e48d3557e9de39f53d3ec5f0f09ea9330833add)
 
 > Explain how to explore sample businesses and build a report from statements
 
@@ -923,7 +921,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `e0cc130ff72d048a5ab163e309fe034c9e943fe5`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-02 19:00:10 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e0cc130ff72d048a5ab163e309fe034c9e943fe5)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e0cc130ff72d048a5ab163e309fe034c9e943fe5)
 
 > Add README visuals so users can preview reports and follow the setup steps
 > 
@@ -936,7 +934,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `bf2b5f0f65add75797e7c08f530d2a32e6b25be0`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-17 20:44:12 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/bf2b5f0f65add75797e7c08f530d2a32e6b25be0)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/bf2b5f0f65add75797e7c08f530d2a32e6b25be0)
 
 > Put English first in six bilingual project documents
 > 
@@ -949,7 +947,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `9b3db4fd77c25a47bf0cf4b47fcc469142a9f639`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-17 20:48:59 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9b3db4fd77c25a47bf0cf4b47fcc469142a9f639)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/9b3db4fd77c25a47bf0cf4b47fcc469142a9f639)
 
 > Delete templates/file
 
@@ -958,7 +956,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `d7024b2054ecd3d0d03f9c091dd8a3c46b5ffa32`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-17 21:05:46 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/d7024b2054ecd3d0d03f9c091dd8a3c46b5ffa32)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/d7024b2054ecd3d0d03f9c091dd8a3c46b5ffa32)
 
 > Refresh commit history through November 17, 2026
 >
@@ -973,7 +971,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-19 19:36:06 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a)
 
 > Let users explore examples and read their own reports in English or Chinese
 >
@@ -986,7 +984,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `a99f930f69681480f9556d5101296e67aa2b0908`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-19 21:30:13 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a99f930f69681480f9556d5101296e67aa2b0908)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/a99f930f69681480f9556d5101296e67aa2b0908)
 
 > Add English and Chinese demos so readers can preview a report before importing statements
 
@@ -995,7 +993,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `97674238d7607438e1bcbc20093e0a24d9d409ec`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-19 22:53:37 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/97674238d7607438e1bcbc20093e0a24d9d409ec)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/97674238d7607438e1bcbc20093e0a24d9d409ec)
 
 > Document bilingual reports and demos so readers can trace both changes to their commits
 >
@@ -1008,7 +1006,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `55ebf584467ed745352dad642397352ee40b76e3`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-26 21:12:14 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/55ebf584467ed745352dad642397352ee40b76e3)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/55ebf584467ed745352dad642397352ee40b76e3)
 
 > Import Bank of America checking PDFs so users can track cash flow in USD
 >
@@ -1025,7 +1023,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `44c076af3510378a6ace5dfbbc7a377f439e49f8`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-26 21:14:27 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/44c076af3510378a6ace5dfbbc7a377f439e49f8)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/44c076af3510378a6ace5dfbbc7a377f439e49f8)
 
 > Publish the bilingual v0.4.0 download so users can open USD reports offline
 >
@@ -1039,7 +1037,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `313dbc1578cd6f8c0cdb04308cb49ac595e089c4`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-26 21:46:43 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/313dbc1578cd6f8c0cdb04308cb49ac595e089c4)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/313dbc1578cd6f8c0cdb04308cb49ac595e089c4)
 
 > Restore the previous README so readers see the pre-release project guide
 >
@@ -1050,7 +1048,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `a25d0ee94600f1081d9423c674e226aa7beb349e`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-26 21:48:19 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a25d0ee94600f1081d9423c674e226aa7beb349e)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/a25d0ee94600f1081d9423c674e226aa7beb349e)
 
 > Record the README restoration so readers can trace the download link change
 
@@ -1059,7 +1057,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `7009d1d78f9f7dfdbe7d748eb8b9af31163de18b`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-26 22:18:39 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7009d1d78f9f7dfdbe7d748eb8b9af31163de18b)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7009d1d78f9f7dfdbe7d748eb8b9af31163de18b)
 
 > Name supported banks in the README so readers can recognize their statements
 >
@@ -1070,7 +1068,7 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `ad664f1ac500a2d196f859f4036287c4bafe2742`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-26 22:23:52 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ad664f1ac500a2d196f859f4036287c4bafe2742)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ad664f1ac500a2d196f859f4036287c4bafe2742)
 
 > Record the README bank list so readers can trace the wording change
 
@@ -1081,148 +1079,281 @@ Message text is retained as recorded, including historical statements about lang
 - **Commit:** `b4b57154340a02112355e58b595370529424a169`
 - **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
 - **Committed:** 2026-11-27 00:01:08 UTC+08:00
-- **Source:** [View commit and changes](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/b4b57154340a02112355e58b595370529424a169)
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/b4b57154340a02112355e58b595370529424a169)
 
 > Retire the v0.3.1 ZIP so testers download the current Youshu app
 >
 > Remove the superseded archive from the default branch and point both README download links, file names and extraction instructions to the bilingual v0.4.0 package.
 
+#### 83 · 37c4214
+
+- **Commit:** `37c4214bf81627c1cceaced25116ad2885fb8501`
+- **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
+- **Committed:** 2026-11-27 00:03:53 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/37c4214bf81627c1cceaced25116ad2885fb8501)
+
+> Bundle the current guide and project files for a complete v0.4.0 download
+>
+> Include the approved bilingual README, commit history and the two configuration files carried forward from the prior public package. Verify the unpacked application reads sample USD and CNY statements offline.
+
+### 2026-12-13
+
+#### 84 · 3b75c38
+
+- **Commit:** `3b75c3895e86a77cf2826325b15fa982c849f468`
+- **Author account:** [Zidiefeng](https://github.com/Zidiefeng)
+- **Committed:** 2026-12-13 15:54:48 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3b75c3895e86a77cf2826325b15fa982c849f468)
+
+> Add Plaid as a bank source via a converter to the cash ledger format
+>
+> Local server.mjs (Plaid sandbox link/exchange/accounts/transactions sync, mock fixture when no keys),
+> assets/plaid-convert.js, Connect bank (Plaid) button, tests, .env.example.
+>
+> Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+#### 85 · 4f41b83
+
+- **Commit:** `4f41b83807e18e9752eadf6603a93c1ea3b14f02`
+- **Author account:** [Zidiefeng](https://github.com/Zidiefeng)
+- **Committed:** 2026-12-13 16:26:57 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/4f41b83807e18e9752eadf6603a93c1ea3b14f02)
+
+> Map Plaid categories onto the app's own Chinese categories
+>
+> Software/cloud, rent, fees and food land in the categories her report already uses,
+> so the Chinese report has no English names and fixed spending is no longer 0%.
+> Account names drop the Plaid prefix. Tests cover the mapping; README test command fixed.
+>
+> Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+#### 86 · 5232d69
+
+- **Commit:** `5232d69479b80f1c4cb092e09130df2fec2cc3f3`
+- **Author account:** [Zidiefeng](https://github.com/Zidiefeng)
+- **Committed:** 2026-12-13 16:26:57 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/5232d69479b80f1c4cb092e09130df2fec2cc3f3)
+
+> Plaid import without file wording; one Chinese/English button with inline errors
+>
+> Import is labelled "Plaid · &lt;bank&gt;" (no made-up csv name); the upload card, file settings,
+> PDF tip and required account field are hidden for it. The button follows the language
+> switch, shows errors inline, and stays reachable once a report exists. Adds
+> REMAINING-FOR-YUCHEN.md.
+>
+> Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+#### 87 · 38e3749
+
+- **Commit:** `38e3749fceafd86948911b41cc7f9dd8fea9ee01`
+- **Author account:** [Zidiefeng](https://github.com/Zidiefeng)
+- **Committed:** 2026-12-13 16:29:56 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/38e3749fceafd86948911b41cc7f9dd8fea9ee01)
+
+> Keep the server up when a Plaid API call fails
+>
+> The 200 header was written before the handler ran, so any thrown error
+> (bad keys, bad JSON) wrote headers twice and crashed the process.
+>
+> Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+#### 88 · 6c411e0
+
+- **Commit:** `6c411e06715b13cfda037dce9617def51bf68c82`
+- **Author account:** [Zidiefeng](https://github.com/Zidiefeng)
+- **Committed:** 2026-12-13 16:57:56 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82)
+
+> Plaid: connect always links a new bank, linked-bank list with inline disconnect
+>
+> - Connect always opens Plaid Link; data pull merges all linked banks without duplicate accounts or transactions.
+> - /api/plaid/status lists {itemId, institution, accountCount} (no tokens); account count cached at link time.
+> - /api/plaid/remove calls Plaid /item/remove and deletes the item from the store.
+> - PLAID_STORE override; mock mode adds fake items via /api/plaid/mock-link and never uses .plaid/items.json.
+> - Tests for merge/dedupe, store remove and mock server routes; node --test plaid/ works.
+>
+> Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+#### 89 · 0d0cbed
+
+- **Commit:** `0d0cbedbd41c4fc4db237c88fb77eb27b80270ec`
+- **Author account:** [Zidiefeng](https://github.com/Zidiefeng)
+- **Committed:** 2026-12-13 17:09:55 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0d0cbedbd41c4fc4db237c88fb77eb27b80270ec)
+
+> README rewrite (Chinese + English), PolyForm Noncommercial 1.0.0 license
+>
+> Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+#### 90 · fc80c0a
+
+- **Commit:** `fc80c0a696aa61aa8daadf35fdd01be604003ef8`
+- **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
+- **Committed:** 2026-12-13 23:15:29 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/fc80c0a696aa61aa8daadf35fdd01be604003ef8)
+
+> Merge pull request #1 from Zidiefeng/cc/plaid
+>
+> 接入 Plaid 作为银行数据来源（仅现金账户）+ README 重写 + 协议（PolyForm Noncommercial）
+
+#### 91 · 57cd153
+
+- **Commit:** `57cd1532630a6510972008017094d061520ddfc4`
+- **Author account:** [Zidiefeng](https://github.com/Zidiefeng)
+- **Committed:** 2026-12-13 23:37:38 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/57cd1532630a6510972008017094d061520ddfc4)
+
+> Docs: v0.5.0, ZIP is statements-only v0.4.0, DEPLOY.md explains Plaid needs the local server
+>
+> Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+#### 92 · e711d7d
+
+- **Commit:** `e711d7d0a7650079e936164484ba140aaa039de0`
+- **Author account:** [MirandaZhao](https://github.com/MirandaZhao)
+- **Committed:** 2026-12-13 23:42:42 UTC+08:00
+- **Source:** [View commit and changes](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e711d7d0a7650079e936164484ba140aaa039de0)
+
+> Merge pull request #2 from Zidiefeng/cc/readme-notes
+>
+> 说明更新：版本号 v0.5.0、ZIP 说明、DEPLOY.md 加 Plaid
+
 ---
 
 ## 中文
 
-本文件收录**截止下方快照、可从 `main` 分支追溯的全部 82 条提交**，逐条保留原始标题和完整正文。中英文摘要按开发阶段归纳，另保留早期版本说明及其历史来源链接。
+**2026 年 9 月 22 日至 12 月 13 日 · `main` 分支共 92 条提交** · [查看原始提交记录](#original-commit-messages)
 
-- **仓库：** [MirandaZhao/OPC-Auto-Finance-Report](https://github.com/MirandaZhao/OPC-Auto-Finance-Report)；分支：`main`。
-- **覆盖期间：** 2026-09-22 至 2026-11-27，按提交者时间换算为北京时间（Asia/Shanghai，UTC+08:00）。
-- **截止提交：** [b4b5715](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/b4b57154340a02112355e58b595370529424a169)（`b4b57154340a02112355e58b595370529424a169`），提交时间为 2026-11-27 00:01:08 UTC+08:00。
-- **记录数量：** 82 条，原始记录按最早到最近完整展开。
-- **整理日期：** 2026-11-27。本次快照之后的提交，包括后续发布这份重新生成文档的提交，不在收录范围内。
-- **原始记录：** [查看全部提交说明](#original-commit-messages)。
+有数帮助一人公司创始人和小微企业主掌握现金收支。企业主可以通过 Plaid 一次导入多家受支持的美国银行账户的已入账交易，也可以手动上传银行账单。点击月度汇总即可追溯具体交易，调整收入、支出或客户付款时间可以看到未来六个月的现金余额变化，方便提前安排资金。
 
-**整理方法：** 阶段摘要依据 GitHub 中的提交说明编写，分别表述软件更改、文档修改、打包和文件清理。原始提交的措辞、拼写和正文完整保留，仅统一换行格式。历史消息中的测试结果、未完成事项及当时的语言顺序均按当时记录保留；重新整理本文件不代表重新执行软件测试或完成新的部署。
+- 仓库 · [MirandaZhao/small-business-and-opc-financial-reports](https://github.com/MirandaZhao/small-business-and-opc-financial-reports)
+- 截止提交 · [e711d7d0a7650079e936164484ba140aaa039de0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e711d7d0a7650079e936164484ba140aaa039de0) · 北京时间 2026-12-13 23:42:42
+- 作者账号 · MirandaZhao 85 条（含 2 次合并），Zidiefeng 7 条。
+
+### 企业主如何核对现金流
+
+| 操作 | 用途 |
+| --- | --- |
+| [连接银行](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82) | 通过 Plaid 获取已关联账户的交易，省去逐家下载文件的步骤。 |
+| [手动上传](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711) | 无需连接银行，直接导入 CSV、Excel 或 PDF 文件。 |
+| [核对总额](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/55ebf584467ed745352dad642397352ee40b76e3) | 核对美国银行（Bank of America）账单汇总金额，跳过重复导入。 |
+| [追溯明细](README.md#现金报告示例) | 点击支出分类，查看哪些付款导致当月开支增加。 |
+| [提前安排支出](README.md#客户晚付-30-天会怎样) | 查看客户晚付 30 天时，哪个月的预计现金余额最低。 |
 
 ### 开发阶段概览
 
-| 期间（北京时间） | 提交数 | 阶段内容 |
-|---|---:|---|
-| 2026-11-27 | 1 | 为试用者保留一个当前版本下载包 |
-| 2026-11-26 | 6 | 支持美国银行账单导入、发布 v0.4.0 并恢复先前的 README |
-| 2026-11-19 | 3 | 支持中英文报告，导入账单前即可观看演示 |
-| 2026-11-17 | 3 | 调整双语文档顺序、清理模板目录并整理提交历史 |
-| 2026-11-02 | 2 | 补充报告制作说明与 README 配图 |
-| 2026-11-01 | 30 | 更新看板、分发 v0.3.1 并整理文档 |
-| 2026-10-26 | 2 | 明确验证范围与部署步骤 |
-| 2026-10-22 至 2026-10-23 | 4 | 发布双语原型说明并标明应用材料待上传 |
-| 2026-09-28 至 2026-10-10 | 16 | 细化设计、评估与操作说明 |
-| 2026-09-22 | 15 | 建立初始项目与配套文档 |
-| **合计** | **82** | |
+| 时间（2026 年） | 提交数 | 原始记录 | 功能与用途 |
+| --- | ---: | --- | --- |
+| 12 月 13 日 | 9 | [84–92](#84--3b75c38) | [通过 Plaid 一次导入多家银行的交易](#zh-84) |
+| 11 月 27 日 | 2 | [82–83](#82--b4b5715) | [用同一个下载包离线试用有数](#zh-82) |
+| 11 月 26 日 | 6 | [76–81](#76--55ebf58) | [用银行账单汇总金额核对导入的交易](#zh-76) |
+| 11 月 19 日 | 3 | [73–75](#73--0a8a54a) | [中英文切换时保留银行原始交易说明](#zh-73) |
+| 11 月 17 日 | 3 | [70–72](#70--bf2b5f0) | [查找项目指南并追溯代码变更](#zh-70) |
+| 11 月 02 日 | 2 | [68–69](#68--8e48d35) | [导入个人账单前预览示例报告](#zh-68) |
+| 11 月 01 日 | 30 | [38–67](#38--3d096cf) | [在本机把账单整理成现金报告](#zh-38) |
+| 10 月 26 日 | 2 | [36–37](#36--0f9a83b) | [核对财务计算的测试范围](#zh-36) |
+| 10 月 22 日至 10 月 23 日 | 4 | [32–35](#32--ac54bb9) | [区分账面利润与手头现金](#zh-32) |
+| 09 月 28 日至 10 月 10 日 | 16 | [16–31](#16--3dfa0eb) | [核查财务评分的计算方法](#zh-16) |
+| 09 月 22 日 | 15 | [01–15](#01--4e0e0e6) | [体验示例报告和六个月现金流预测](#zh-01) |
+| **合计** | **92** | **01–92** | |
 
-### 2026-11-27｜为试用者保留一个当前版本下载包
+<a id="zh-84"></a>
 
-共 1 条提交。
+### 2026-12-13 · 通过 Plaid 一次导入多家银行的交易
 
-- 移除 v0.3.1 压缩包，将中英文 README 的下载入口和解压说明更新为 v0.4.0，方便试用者下载并打开当前版本。[b4b5715](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/b4b57154340a02112355e58b595370529424a169)。
+- Zidiefeng 开发了 Plaid 接口。企业主授权后，一次就能导入多家受支持银行的已入账美元交易，省去逐家下载、整理文件的步骤。 [3b75c38](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3b75c3895e86a77cf2826325b15fa982c849f468)、[6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82)
+- 系统检查重复连接的账户和重复交易。银行直连和手动上传共用核对页面，企业主可以在入账前检查明细。 [3b75c38](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3b75c3895e86a77cf2826325b15fa982c849f468)、[6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82)
+- 修正房租、软件费用等分类，解决固定支出占比误显示为 0% 的问题，让企业主更容易估算每月要预留的资金。 [4f41b83](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/4f41b83807e18e9752eadf6603a93c1ea3b14f02)
+- 用户可以单独断开某家银行。导入失败时，页面提供中英文错误提示，用户无需重启服务即可重试。 [5232d69](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/5232d69479b80f1c4cb092e09130df2fec2cc3f3)、[38e3749](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/38e3749fceafd86948911b41cc7f9dd8fea9ee01)、[6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82)
+- MirandaZhao 将 Plaid 接口和配置说明合并到主分支。v0.5.0 通过本地服务连接银行，v0.4.0 下载包仍可离线导入账单。 [0d0cbed](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0d0cbedbd41c4fc4db237c88fb77eb27b80270ec)、[fc80c0a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/fc80c0a696aa61aa8daadf35fdd01be604003ef8)、[57cd153](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/57cd1532630a6510972008017094d061520ddfc4)、[e711d7d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e711d7d0a7650079e936164484ba140aaa039de0)
 
-### 2026-11-26｜支持美国银行账单导入、发布 v0.4.0 并恢复先前的 README
+<a id="zh-82"></a>
 
-共 6 条提交。
+### 2026-11-27 · 用同一个下载包离线试用有数
 
-- 支持导入美国银行美元支票账户月结单 PDF，并核对交易明细、分项合计与账单余额。用户可以用中文或英文查看美元收支，美元和人民币分别建账。[55ebf58](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/55ebf584467ed745352dad642397352ee40b76e3)。
+- MirandaZhao 将中英文下载入口统一指向 v0.4.0，避免用户按新版指引下载到旧版应用。 [b4b5715](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/b4b57154340a02112355e58b595370529424a169)
+- 下载包包含应用、使用指南和配置文件。解压后的应用可离线读取美元和人民币示例账单。 [37c4214](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/37c4214bf81627c1cceaced25116ad2885fb8501)
 
-- 发布 v0.4.0 双语下载包，并在当时 README 的中、英文部分提供入口，让用户可以离线查看美元报告。提交历史也收录了账单导入功能。[44c076a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/44c076af3510378a6ace5dfbbc7a377f439e49f8)。
+<a id="zh-76"></a>
 
-- 恢复 v0.4.0 发布前的 README 及其中的 v0.3.1 下载链接。用户仍可从仓库取得 v0.4.0 下载包。[313dbc1](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/313dbc1578cd6f8c0cdb04308cb49ac595e089c4)。
+### 2026-11-26 · 用银行账单汇总金额核对导入的交易
 
-- 在中英文提交历史中记录 README 及 v0.3.1 下载链接的恢复，方便读者追溯这次改动。[a25d0ee](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a25d0ee94600f1081d9423c674e226aa7beb349e)。
+- 有数在本机读取美国银行（Bank of America）美元支票账户文字版月结单，核对各项收付款合计及期初、期末余额，帮助发现漏读的交易。 [55ebf58](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/55ebf584467ed745352dad642397352ee40b76e3)
+- 重复导入同一份账单时会跳过已导入的记录，避免重复计算。美元与人民币分账保存，恢复备份时也保留币种。 [55ebf58](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/55ebf584467ed745352dad642397352ee40b76e3)
+- 双语指南列出支持的银行和支付平台，并说明如何离线打开美元报告。 [44c076a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/44c076af3510378a6ace5dfbbc7a377f439e49f8)、[7009d1d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7009d1d78f9f7dfdbe7d748eb8b9af31163de18b)
 
-- 在 README 英文首句列出 BOA、BOB 和 CMB，并使用 WeChat Pay 名称，方便读者确认自己的账单来源。[7009d1d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7009d1d78f9f7dfdbe7d748eb8b9af31163de18b)。
+<a id="zh-73"></a>
 
-- 在中英文提交历史中记录银行简称和 WeChat Pay 的表述，方便读者追溯英文首句的修改。[ad664f1](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ad664f1ac500a2d196f859f4036287c4bafe2742)。
+### 2026-11-19 · 中英文切换时保留银行原始交易说明
 
-### 2026-11-19｜支持中英文报告，导入账单前即可观看演示
+- 报表、图表和导出文件支持中英文切换。银行原始名称和交易说明保持不变，方便用户把报告里的付款与原账单逐笔对照。 [0a8a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a)
+- 应用记住用户的语言偏好。用户也可以先看双语演示，熟悉报表中的各项名称。 [0a8a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a)、[a99f930](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/a99f930f69681480f9556d5101296e67aa2b0908)
 
-共 3 条提交。
+<a id="zh-70"></a>
 
-- 在「随机体验」和「我的报告」中加入语言切换并记住选择，离线下载包也同步更新。用户可以用中文或英文查看图表、财务报表、交易明细和导出内容，并用导入时保留的原始名称和说明核对账单。[0a8a54a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0a8a54a990f24e5b1886ce3c0f22ef77e0ba1c1a)。
+### 2026-11-17 · 查找项目指南并追溯代码变更
 
-- 在 README 的英文区和中文区开头分别加入 17.5 秒的循环演示和 MP4 下载链接。访客可以先看现金预测，再看一笔支出如何追溯到原始账单，然后决定是否导入自己的账单。[a99f930](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a99f930f69681480f9556d5101296e67aa2b0908)。
+- 六份双语指南将英文放在前面，方便英文读者查找安装步骤、数据处理说明和测试结果。 [bf2b5f0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/bf2b5f0f65add75797e7c08f530d2a32e6b25be0)
+- 每条提交记录附有作者账号、时间和提交编号，读者可以从摘要查看具体修改。 [d7024b2](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/d7024b2054ecd3d0d03f9c091dd8a3c46b5ffa32)
 
-- 将双语报告和 README 演示片的更新收录进中英文提交历史，方便读者找到对应的原始改动。[9767423](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/97674238d7607438e1bcbc20093e0a24d9d409ec)。
+<a id="zh-68"></a>
 
-### 2026-11-17｜调整双语文档顺序、清理模板目录并整理提交历史
+### 2026-11-02 · 导入个人账单前预览示例报告
 
-共 3 条提交。
+- 指南先演示如何查看虚构企业，再说明如何用个人账单生成报告，用户可以先试用再决定是否导入自己的数据。 [8e48d35](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8e48d3557e9de39f53d3ec5f0f09ea9330833add)
+- 简短动画展示如何打开应用、导入账单和查看预测，用户可按步骤对照操作。 [e0cc130](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e0cc130ff72d048a5ab163e309fe034c9e943fe5)
 
-- 将六份项目文档调整为英文在前、中文在后，更新导航和位置指代并保留原始提交说明。第三方许可文件、应用文件和下载 ZIP 保持不变。 [bf2b5f0](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/bf2b5f0f65add75797e7c08f530d2a32e6b25be0)。
+<a id="zh-38"></a>
 
-- 删除 templates/file 路径。 [9b3db4f](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9b3db4fd77c25a47bf0cf4b47fcc469142a9f639)。
+### 2026-11-01 · 在本机把账单整理成现金报告
 
-- 整理截至 11 月 17 日上一快照的 71 条提交，保留原始说明、作者账号、时间和链接，方便读者在 GitHub 上逐条核对开发摘要。[d7024b2](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/d7024b2054ecd3d0d03f9c091dd8a3c46b5ffa32)。
+- MirandaZhao 增加了在浏览器内读取 CSV、Excel 和 PDF 文件的功能。企业主可以在本机生成报告，无需把原始账单传到网站。 [8bbdf22](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/8bbdf22f2771c412a2128b54eb4c0dcb35c3522c)、[002a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711)
+- 财务模板展示交易数据的排列方式，方便用户按示例整理自己的表格。 [960dffd](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/960dffd9d8ec72ce74b813888ed121c2ac83a75c)
+- 解压后在浏览器中即可查看示例和创建报告，无需安装或注册。 [7933c62](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/7933c62227ea127fcbdfba0bbf4888b7777aac08)、[002a54a](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711)
+- 双语测试报告列出已检查的功能及范围，方便查找仍需核实的项目。 [c9adf3e](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/c9adf3e56298214e4be698ebc7816e9649400505)
 
-### 2026-11-02｜补充报告制作说明与 README 配图
+<a id="zh-36"></a>
 
-共 2 条提交。
+### 2026-10-26 · 核对财务计算的测试范围
 
-- 说明如何浏览示例企业，以及如何使用账单制作报告。 [8e48d35](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8e48d3557e9de39f53d3ec5f0f09ea9330833add)。
+- MirandaZhao 记录了 28 项本地检查，涵盖现金余额、预测边界和导出数字，并注明仍待检查的部分。 [ce79a3c](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8)
+- 部署指南逐步展示本地预览结果，便于发布前发现设置问题。 [0f9a83b](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/0f9a83b478ba161e0f7b24484fbe0f46d37978df)
 
-- 发布中英文封面图和动图，涵盖示例企业、账单导入、现金流预测及打开软件的步骤，使用 README 已引用的素材路径。 [e0cc130](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e0cc130ff72d048a5ab163e309fe034c9e943fe5)。
+<a id="zh-32"></a>
 
-### 2026-11-01｜更新看板、分发 v0.3.1 并整理文档
+### 2026-10-22 至 2026-10-23 · 区分账面利润与手头现金
 
-共 30 条提交。
+- 示例解释了盈利企业为什么还可能缺钱。销售收入可以在客户支付发票前确认，但到期账单仍需用手头现金支付。 [ac54bb9](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ac54bb909fe8f073b07f4f23bcae44bffe4057c3)
+- 双语指南区分当时可用的演示与待上传的原型文件，让用户能用现有文件完成操作。 [097e045](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/097e045d1bb179d0ac885dc9144f4816c10bf6ad)、[9deb102](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/9deb102d235f43c7dc07dfa80e232dc2729d1892)
 
-- 更新支持示例体验与个人报告的看板，加入本机账单处理组件，并提供用于数据准备和导入的财务模板。 [7933c62](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7933c62227ea127fcbdfba0bbf4888b7777aac08)、[8bbdf22](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8bbdf22f2771c412a2128b54eb4c0dcb35c3522c)、[960dffd](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/960dffd9d8ec72ce74b813888ed121c2ac83a75c)。
+<a id="zh-16"></a>
 
-- 发布 v0.3.1 双语评估报告和部署说明，完善工作流程指引，并统一 EVALUATION.md、WORKFLOW.md 文件名。 [c9adf3e](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/c9adf3e56298214e4be698ebc7816e9649400505)、[dd65c1c](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/dd65c1c01319dcb398e60bab872327c6e78e78c2)、[aab2119](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/aab2119abb84a90334123cbffe2d06aa0e6a697c)、[373e5fc](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/373e5fcff53b52b761aaa87a0d3021f1b7afe129)。
+### 2026-09-28 至 2026-10-10 · 核查财务评分的计算方法
 
-- 记录 v0.3.1 软件包的分发，包含账单导入、财务报告和双语文档，并完善 README 中的 ZIP 下载链接。 [002a54a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/002a54aa76833e56f4d71fdee9cea6f19f0ef711)、[9147e9b](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9147e9b2fb2c2fe271c7e1bb684e62fda66102cb)。
+- 设计文档公开评分公式和阈值，方便企业主查明预警原因，判断标准是否适合本企业。 [fe19175](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/fe19175406ee3b3392afaf6a08fd438c82c07eda)、[09859b8](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/09859b8cc8f9640cf39c32eae898ca581cd38a63)
+- 测试说明列出复核现金余额、CSV 导入和评分的步骤，便于定位结果差异。 [75d2030](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/75d2030ced6a23e65e11af2ca68ac49b3f76ae0d)、[3ec6056](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/3ec6056f85a2d76b1dd2852b7d730463431663f2)
+- 发布清单把数据导入、测试和变更记录放在一起，便于协作者在分发应用前逐项检查。 [e07ea6c](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e07ea6ce6f7f0a7f2d6f95e42b739b272aad20a7)
 
-- 完善 README 文字与截图，并更新提交历史文档。完整记录另保留当日各次文件删除、重命名与上传。 [5aeaee6](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/5aeaee6c5e4237238abd842e5d6bf7cb55a1b8f5)、[bd4dd64](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/bd4dd64262d0d151477ae9119ba78de7be06ae30)、[86cf00d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/86cf00dafb5bf21d098584ec2e0692e5f49cff46)、[0b01624](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0b01624b5bdd5a7957433d5b7bfac73c7359e509)。
+<a id="zh-01"></a>
 
-### 2026-10-26｜明确验证范围与部署步骤
+### 2026-09-22 · 体验示例报告和六个月现金流预测
 
-共 2 条提交。
+- MirandaZhao 发布示例报告和评分规则，读者可以从风险提示追溯到触发提示的财务数据。 [1eb0a78](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc)、[cf3aa8d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a)
+- 通过调整收入、客户付款时间及弹性支出，企业主可以找出未来六个月中需要多留现金的月份。 [1eb0a78](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc)、[35d5750](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/35d575042032cd7460471c0803b39ba06d5d9b5a)
+- 评估清单结合自动化测试和页面检查，同时核对计算结果及其在示例报告中的呈现。 [e7d09f1](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/e7d09f131816067402407846736093fd7120f860)、[cf3aa8d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a)
 
-- 将 TEST.md 替换为记录 28 项检查的评估报告，覆盖场景结构、现金历史、权责发生制衔接、财务报表、预测边界、明细类型、CSV 输出及交互。提交说明区分了本地 Node.js 23/24 运行记录与尚未执行的 Node.js 22/24 Actions 矩阵。 [ce79a3c](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8)。
+### 项目测试记录
 
-- 将 DEPLOY.md 替换为本机预览、仓库检查、GitHub Pages 配置和发布记录的双语操作指南。这是文档更新，不表示已完成托管部署。 [0f9a83b](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/0f9a83b478ba161e0f7b24484fbe0f46d37978df)。
+以下结果按当时项目记录的日期列出。
 
-### 2026-10-22 至 2026-10-23｜发布双语原型说明并标明应用材料待上传
+| 日期 | 记录内容 | 来源 |
+| --- | --- | --- |
+| 9 月 22 日 | 版本说明记录了 14 项财务计算测试，全部通过。 | [35d5750](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/35d575042032cd7460471c0803b39ba06d5d9b5a) |
+| 10 月 26 日 | 28 项本地检查涵盖现金余额、预测边界、120 类报表明细和 CSV 导出。当时还未运行 GitHub 工作流。 | [ce79a3c](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/ce79a3cebc6fe61d953e4b9b3534fb7f7c6be7c8) |
+| 11 月 27 日 | 解压后的 v0.4.0 应用可以离线读取美元和人民币示例账单。 | [37c4214](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/37c4214bf81627c1cceaced25116ad2885fb8501) |
+| 12 月 13 日 | 使用模拟银行连接测试多家银行记录合并、去重及单独断开连接。 | [6c411e0](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/commit/6c411e06715b13cfda037dce9617def51bf68c82) |
 
-共 4 条提交。
-
-- 仅发布 docs/TECHNICAL_SUMMARY.md，解释现金结余、账务利润、净利率、现金可支撑时间、合成场景及验证边界。提交说明标注配套应用和相关材料当时仍待上传。 [ac54bb9](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/ac54bb909fe8f073b07f4f23bcae44bffe4057c3)。
-
-- 按当时提交记录，先修订、后替换中文在前、英文在后的 README，区分已发布的制造业示例与已准备的 OPC AI 原型，说明使用步骤与限制，并标注配套应用材料仍待上传。 [097e045](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/097e045d1bb179d0ac885dc9144f4816c10bf6ad)、[8e20169](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/8e2016934daff5ee692a4073a97829958ec0a25d)。
-
-- 发布 DEPLOY.md 和 docs/DEPLOYMENT.md，说明本机预览、GitHub Pages 配置及部署记录。提交说明明确仅发布文档，未改变托管设置，也未宣称部署成功。 [9deb102](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9deb102d235f43c7dc07dfa80e232dc2729d1892)。
-
-### 2026-09-28 至 2026-10-10｜细化设计、评估与操作说明
-
-共 16 条提交。
-
-- 扩展设计文档中的系统架构、数据模型、评分规则、财务指标定义、计算细节和阈值说明。 [3dfa0eb](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3dfa0ebd528473dd6e4545990e344f049c3bd72e)、[fe19175](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/fe19175406ee3b3392afaf6a08fd438c82c07eda)、[09859b8](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/09859b8cc8f9640cf39c32eae898ca581cd38a63)。
-
-- 增加并完善评估报告中的已记录结果、覆盖范围、复现步骤、限制及建议，涉及现金流核对、CSV 导入和评分。 [e46e9c4](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e46e9c41987be39843d7688dff18c7511fdcad4e)、[75d2030](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/75d2030ced6a23e65e11af2ca68ac49b3f76ae0d)、[3ec6056](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3ec6056f85a2d76b1dd2852b7d730463431663f2)、[3bd7554](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/3bd75549318c839c7be5e71380ee1df589f472ce)。
-
-- 补充静态托管和 GitHub Pages 部署指引，以及环境、数据处理和自定义域名说明。 [15d7b57](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/15d7b57d788ba1a4b6f3012e2b5899f56b1944c8)、[257a714](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/257a7147dd75e009a61b6e270df08fffe1782554)、[556c430](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/556c430aec2365da6968366637e88d808d4d115b)。
-
-- 完善 README 的设计解释、使用限制和贡献指引，并细化数据导入、开发及发布流程。 [2ab3fa4](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/2ab3fa470f41e79d0d54f880b306952d6802ea44)、[82f7a4a](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/82f7a4aabe9e17281389cea0cebd39ded4bd546c)、[a9a8d50](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/a9a8d5007d321422c22d17817cb535ca97c9097a)、[e07ea6c](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e07ea6ce6f7f0a7f2d6f95e42b739b272aad20a7)。
-
-### 2026-09-22｜建立初始项目与配套文档
-
-共 15 条提交。
-
-- 初始化仓库并加入用于评审的示例财务报告。 [4e0e0e6](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/4e0e0e6f8c3112e9087b36ffdc9c5855be0c6964)、[cf3aa8d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/cf3aa8d01f22d851d3dcc7d684f20194d7bb1f6a)、[21d2830](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/21d2830225e98a7d97a84d32e9a99802902e8f3f)。
-
-- 加入设计文档，说明目标、架构、数据模型、评分、建议生成、预测、渲染及已知限制。 [1eb0a78](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/1eb0a788c36553a8f384a5e51e71db57d67d28bc)。
-
-- 创建测试评估文档和静态 HTML 部署说明，并为发布流程补充变更记录与测试步骤。 [e7d09f1](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/e7d09f131816067402407846736093fd7120f860)、[9f7a986](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/9f7a9862c91a1d523ae24b25b1edd4c2eadb6fee)、[f2e97ac](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/f2e97acbffd2a77517bbab160680a7b988e7d0a6)。
-
-- 修订 README 中的项目概览、现金流及许可说明，并创建标注 version 1.0.0 的初始提交历史文档。保留该历史名称，不据此推断版本先后关系。 [7034f10](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/7034f108f3862fce7c57fffbc8d0398de1a87e60)、[d0af6cb](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/d0af6cbc8ddd8c8b7b080fdc56919a32228e6419)、[87a83f4](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/87a83f4d1b14b3536f449b1d2340852d327eb6db)、[35d5750](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/commit/35d575042032cd7460471c0803b39ba06d5d9b5a)。
-
-**版本名称说明：** 历史消息出现过“version 1.0.0”、“v0.3.1”和“v0.4.0”。本文件保留当时的名称，不据此推断统一的版本顺序或 Git 标签。
+版本号 1.0.0、v0.3.1、v0.4.0 和 v0.5.0 沿用各阶段项目记录中的名称。
 
 ### 历史版本说明原文
 
@@ -1230,7 +1361,7 @@ Message text is retained as recorded, including historical statements about lang
 
 #### v0.3.1 — 2026-11-01
 
-来源：[Commit History.md · 86cf00d](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/blob/86cf00dafb5bf21d098584ec2e0692e5f49cff46/Commit%20History.md)，原文“四、版本节点”中的 0.3.1 小节。
+来源：[Commit History.md · 86cf00d](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/blob/86cf00dafb5bf21d098584ec2e0692e5f49cff46/Commit%20History.md)，原文“四、版本节点”中的 0.3.1 小节。
 
 > 当前发布版本，中英双语文档。
 > 
@@ -1243,7 +1374,7 @@ Message text is retained as recorded, including historical statements about lang
 
 #### 1.0.0 — 2026-09-22
 
-来源：[首次提交的 Commit History.md · 35d5750](https://github.com/MirandaZhao/OPC-Auto-Finance-Report/blob/35d575042032cd7460471c0803b39ba06d5d9b5a/Commit%20History.md)。
+来源：[首次提交的 Commit History.md · 35d5750](https://github.com/MirandaZhao/small-business-and-opc-financial-reports/blob/35d575042032cd7460471c0803b39ba06d5d9b5a/Commit%20History.md)。
 
 > 首个公开版本。
 > 
